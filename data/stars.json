@@ -2,308 +2,308 @@
  "https://github.com/030611/dsh-telemetry-redactor": {
   "stars": 2,
   "createdAt": "2026-08-13",
-  "etag": "W/\"b670bcc1c1ec12a765a43d4bd459eb0ed8341fbbc796f426835a22b440cfe427\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"80562d6e963027068074440145f4eefc55d9af3d184b7067a280bccd0f9e95f2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/030611/dsh-verification-receipt": {
   "stars": 4,
   "createdAt": "2026-08-13",
-  "etag": "W/\"5bcfb14935093935f7844a8dab555b0aff02ec278e50a11a06a44ba689b256b8\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8b58789f0161a2bb53b3ed8fe724c65dcbaab8ecff6ac84174ccc92380759cf0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/0xsline/dsh-spotlight": {
   "stars": 23,
   "createdAt": "2026-08-13",
-  "etag": "W/\"5e511649f4013d01373c3b461b2ade1435a381715beec56d984fba647bfe831a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"14132010909d792110460568c0d0d08eae1dc387b221cfc5ae3ca6e48f6fb14a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/15828148/dsh-portable-launcher": {
   "stars": 3,
   "createdAt": "2026-08-13",
-  "etag": "W/\"6d26e02a687d663ae3d44f5815659c0731d94f63eaea2f523b6428bac034e15a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4e67dd9abd9a1ed726a74b0a5cb772f09f613581f80327d264bbe399c0a03eec\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/1na-ko/dsh-hdc-bridge": {
   "stars": 22,
   "createdAt": "2026-08-13",
-  "etag": "W/\"47742c611fbafcbb558ad2240c0e80f698affff0dea5aada1f8d836d9fa71a04\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"0aa5cbba9179630d6c8185f6751936a2969da85329ebb8860a79091e0130ec00\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/263311487-ux/dsh-verify": {
   "stars": 3,
   "createdAt": "2026-08-16",
-  "etag": "W/\"792f6ac14aae2352931195ed7ec7da6ce4124ae014c99680aed17f7c37587406\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a6f62eb8cc93586e4025ade7cf0eec99040c05dbd77fc177af5f86ec439e7db2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/940842546/dsh-permissions": {
-  "stars": 4,
+  "stars": 5,
   "createdAt": "2026-08-15",
-  "etag": "W/\"caa4ced4d3c2a8e646b673b567eece1cf03879338fe267b6e07bfd03829229a9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e8e7d0b48ece5fdac5046fb6de28572359466bf700c8c14002bf7ac2bf0bfe89\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/940842546/dsh-usage-billing": {
-  "stars": 9,
+  "stars": 10,
   "createdAt": "2026-08-14",
-  "etag": "W/\"7b345d30d569987c018178b08c7d1b196a6d201ff69c72914c74329c2bfcacda\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b17f12f64bb8777330446863884fed8d4afb2afa2b1786f41458258ccf32e740\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/a903067276-rgb/dsh-file-mentions": {
   "stars": 17,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a3f0557a3684c670f20b30e5a4e44867b5fd0a0b416d6f715f61ce547f50de3c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e84d5963746b5b8397367c99ec5dedb20e338412f92ed8dd3623cc1e8d2cf374\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/a903067276-rgb/dsh-hud": {
   "stars": 10,
   "createdAt": "2026-08-14",
-  "etag": "W/\"125602f7837b7c3dfae5efcb28ef8e9d8503f6be420b2d4ad9f8cddb83bc9252\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3700a36533aca06b998bba47808e215e337dbdb8316c2badd2a6d7f5db673bbb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/acefun29/dsh-file-mount": {
-  "stars": 26,
+  "stars": 25,
   "createdAt": "2026-08-14",
-  "etag": "W/\"0a02c155fe94c58d0b52b2e00431358671b5428587361d63fd3abb236d3b5f06\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9263494a8c99fdd62e9769aca22a345bc9fd0b485caa22926b0ba505e83de2aa\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/AKIRACOD/dsh-drag-and-drop": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"3acab18bb186cd33411389ac9a311d74d4954136c958c987a13e37de0bdba122\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d7576191230fc25c661a491f0060a7dbdc35e462327937a83315f6a68fa94277\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/alingalingling/ui-status-label": {
   "stars": 51,
   "createdAt": "2026-08-11",
-  "etag": "W/\"5cfbe8e1e49d96c6048ed4e2fb7f13478fc725ee6f48e0a420b72d072782f4ad\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"cedd2ef2da74e544c81ae95d9d76f5452e87b6f311420b6cec8b61d3a8543f8c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/AlloyPlane/dsh-eye-vision": {
   "stars": 1,
   "createdAt": "2026-08-17",
-  "etag": "W/\"ba514b3b7d829b7453a76dbe2f8be0a13c61599bc1a1969b498b380b37471e33\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ffa1abea2df5a929c161ea0e4f722306745f98cdf4aed1a1fb72035e537fbb24\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/AnacondaKC/dsh-douyin": {
   "stars": 5,
   "createdAt": "2026-08-13",
-  "etag": "W/\"d0276ef49f553f14e9a0a964f1036b497097675194cb03388fdc3dd7af4c844e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c8fc6ea44b6380a99e35c8e2e78ab6a0fe2098e552ebb8c093412ecbb01c3e3d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/AnacondaKC/dsh-stock-market": {
   "stars": 21,
   "createdAt": "2026-08-12",
-  "etag": "W/\"214409e2bf28b883d59a1cd2132a2fb18f9156a4a0410e5e9658bed074963402\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f87a8244460fbc73ff00f2eb3ca290686b4a37af366281ad469a069931c5a684\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Andyqwe44/dsh-notify-win": {
   "stars": 3,
   "createdAt": "2026-08-15",
-  "etag": "W/\"1caddb0c74f543b31b6d19b727224d52d66b0504961ec3503601098aae0fb283\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e53aebd88e7d49b0dff75c75f924d2354a07790550fe7a4e3ac8b7d175a38905\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Anionex/dsh-computer-use": {
-  "stars": 122,
+  "stars": 125,
   "createdAt": "2026-08-13",
-  "etag": "W/\"0770f5a39a8ec84cc4685e7aea3fa6831caddd903716817df7d157a44a169052\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"55cc7b257b7b359fadbbab86dfb2efe0a3f956c5d046c19f7f5cbb317bf762d0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Anionex/dsh-turn-rewind": {
-  "stars": 161,
+  "stars": 162,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e3919b6eec22a706440c34ad12c08347e3534ae138f97589d14fe30d1f82847c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"45320138ad445d00623f26458eff94d1ca5aad77ca16bcd651d9877f46b1133d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Anionex/dsh-vision-toolkit": {
-  "stars": 960,
+  "stars": 962,
   "createdAt": "2026-08-13",
-  "etag": "W/\"740778363aa7c63248598653583bc58521d4a0839967c07e0ec329a2c8134a66\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7bcb7f08cb57853c21e325563930b4607b4f5b87dfd43fa6db26b75742931e6e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Anlushu/hkinsure": {
   "stars": 3,
   "createdAt": "2026-08-16",
-  "etag": "W/\"de6539bc674ee8155a3bf50775092d3af7609421d15d86614defb650ab652e7f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f97af857834ff419002d35bbef3f41868c88f4ff2c2d245d79d3ef32ae8220a7\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/anweat/dsh-browser": {
-  "stars": 35,
+  "stars": 38,
   "createdAt": "2026-08-14",
-  "etag": "W/\"081446167881dcfbb02ddc81fba9d2065433b4fca314b458f3b492540a2fdd30\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d24fbd182cebeb1958e6cd3c49e8495ee110f9f901ed6f5e449e424b42e1edce\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/anweat/dsh-restart": {
   "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"e4875770dbe06164f9a5d796d2091e3e1b0d72057b076452cff55b75d0fb12b3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"be13536b70614ca52603c4fb1796096b4a97ba247a3eb1289ce25d0fc1f58d88\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/anweat/dsh-voice-webspeech": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"c748cc6a2bcfc03657b1ac831cde852752fccb600269f37497d8f64e3badf2d7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ca23b4d44b6e0373f84d0e019f3cc6a254f49d1d25a20d8ed4d233db659b7439\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/anweat/dsh-web-search-pro": {
-  "stars": 96,
+  "stars": 97,
   "createdAt": "2026-08-13",
-  "etag": "W/\"165edb2e20062deaa1ab45b03a7eaf40482d5bb181a39ffc9fb10b996c26a789\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"eb149ec496d8c65d43b04f25236a4bab5e8863f3922a04dbe7f6db064c71cc0d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Areium/dsh-fail-logger": {
   "stars": 11,
   "createdAt": "2026-08-13",
-  "etag": "W/\"dc226fe9d0c87603ee0f397a9082023213d86f73f9b301763a39ea900e8436db\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f14d101f0a0ce1029874edbc7cf62e59a78741a28a0775374bc3d4dd7b3240dd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/arrow949/dsh-turn-approval": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"d31b0bde359113e888368863e36517836df5cb51b97b3d8ab28a3cc959baf4d3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"fa5cf5d293386cf2613ebb3949f85dca32ef387e08f7e344c33dc6005a4b7a72\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/asdf17128/dsh-doctor": {
   "stars": 1,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e470578dd8e70e8e89202cff43759c6868c66b54fed1d241032931e6b97362e3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e4ecdcc4a7cca6c9a3eccd707ce37755198ee1b5f05117f588d7e606cca85734\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/asukasec/dsh-message-preview": {
   "stars": 9,
   "createdAt": "2026-08-14",
-  "etag": "W/\"8a895a6370c0f4b6f30db27e92ef19d8944a96e682357ca53c929c3eb8767034\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"766d6c016333f0ce6bcdc281601cf3c7aa17e3cf0e603349018acbf16633cce3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/awesome-dsh-plugin/dsh-find-plugin": {
-  "stars": 247,
+  "stars": 249,
   "createdAt": "2026-08-14",
-  "etag": "W/\"0c1d006862053ae4780662e3e05a16087c5df1e86c311068ca056f20f6fe44e5\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f87d838a793686d6024fb558baca5cf456a762bcd038829760e393cd55996b49\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/beancookie/dsh-plugin-anydoc": {
   "stars": 7,
   "createdAt": "2026-08-14",
-  "etag": "W/\"5197fcac53dc53cc7c908eab964db549eb3a8611a93242b4c58730f25cdd1ea3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"85abadc8bcb736f1760a9ca7a52e8cf9322ef73cf24e6ba9c853d30339965a0c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/beancookie/dsh-plugin-nintendo": {
   "stars": 1,
   "createdAt": "2026-08-17",
-  "etag": "W/\"e9369bbb8f81c8ca507d32c1b567ef92c15e50f68491c3d7ab83c887d3c5519f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c2092246c6da75e84565a6143c2bc504c74dd8c48ce850949ca24d647ab8da1d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BeiZi6/dsh-opencodego-usage": {
   "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"7618d254072e0f08215c44bc5a758448007574cc1e3e6b26f38991570535eb81\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"57efb5690d682674c9b090d07e287c8abf399a195df781d939a72901ea526522\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BeiZi6/dsh-theme-plugin": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"1b9ea9a88ae6bfb02def6a62a5c67afbf7912e7fbdd7e6bee2153afefad5d216\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8cb6583f2ca832f8d699ca3ad2c3de880b4f2cf6eb6590fb42360b6644cf4a65\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BiBoyang/dsh-eval-harness": {
   "stars": 15,
   "createdAt": "2026-08-13",
-  "etag": "W/\"ac1d313f9e4ea4712e2fd194c73a667cc64c0fc35339490cceb36d8edecf2ab9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"601502dad65e1a9ec999cf311375bfe34f72d1fee0b9d2bb91eab9a3b330f7d0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BiBoyang/dsh-im-bridge": {
   "stars": 11,
   "createdAt": "2026-08-13",
-  "etag": "W/\"b40f28129d5eba5c3acfe51f7f4b50060d91b34ce01908e406e5705d41ce3386\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"54227bf1af7e3c253a10771ab3df270758f1a1f2e22ad0ccf97f845afb224307\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bill9109/dsh-101": {
   "stars": 6,
   "createdAt": "2026-08-08",
-  "etag": "W/\"69a22f18e2e5d140a5d930ebe588356fbf872cf845b2d86ba5ccee5404008437\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7dec349c2fa297e1b45cbd51dcbe00d4a62ab0d9dc00d1f3a357c3fbece6a88b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bill9109/dsh-conversation-share": {
   "stars": 3,
   "createdAt": "2026-08-12",
-  "etag": "W/\"46fb843e38ad2bee8de15885af830306dbced1441313af25fc0b72f6587270ea\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"efafa83cfe2084cdb5f22042a77aa0a83d300e80ffe0c01f15e4234af65e78e0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bill9109/dsh-drag-and-drop": {
   "stars": 20,
   "createdAt": "2026-08-06",
-  "etag": "W/\"9dc43f138b0d04411c804d0891411a487e2c39ecf681e72c67f9e5ae42643a5e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7979489fa011652da8af6d587777782e2346d05f02ee500e460cc9fc0e1b1a59\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bill9109/dsh-web-ui-notify": {
   "stars": 33,
   "createdAt": "2026-08-05",
-  "etag": "W/\"78ed70876841545edf355a99993cbb6347921eb030d4f186ee2060fb886b704c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a4d58d5c1a389d038aae852d1168ea47d38a7a79c25345e8cc5baa064c9e8356\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bill9109/dsh-webbridge": {
   "stars": 3,
   "createdAt": "2026-08-09",
-  "etag": "W/\"670a0c8c1b6a4568d9349ae2baf76d24547923e5eb79e9ed99924222cceb973a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"764427db32777bcc16ac36dc6710dc47174675539ee35bdff8d6af4984bb53b6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/biociao/dsh-science": {
-  "stars": 53,
+  "stars": 55,
   "createdAt": "2026-08-14",
-  "etag": "W/\"96089cedf9d35a6b49486d1c07051ad5227104778b8c6b8be352a2b9ff44723f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c3488b872bad1ee54d7a1c34b33f6221b664b45c1c0ad952f79a5b58513df1eb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bobcat848/dsh-calculator": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"291180e3afdea13b79e770f91afbc70887370a0de7b921f67957745c94972841\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"45b629f9db843cd790485532f5da5d99ab4850435915be7337b5328bd6c986b9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bobleer/dsh-acp-for-bitfun": {
   "stars": 10,
   "createdAt": "2026-08-13",
-  "etag": "W/\"1bb85d69621117c4f3aef80c77fa03f98ae7a26ca98560333a417cbdc67653e0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"52ddca7ce13078cc4cb67294910dd7c225aa8a6975b1e267e513ed8aa6bfd6f7\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bowenliang123/dsh-context": {
-  "stars": 5688,
+  "stars": 5803,
   "createdAt": "2026-08-14",
-  "etag": "W/\"9fa56a90655c8b1b369fbbee88a5676506f55fe6eb509714731f59fd667fb7b2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"745eafe8082a2a0e373ab6f76123a2984738b86008c5b837d524a63e22877d2d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bpc-oss/dsh-web-billing": {
   "stars": 11,
   "createdAt": "2026-08-14",
-  "etag": "W/\"da4e263f8c4105145ac9f15d03c57b549c1d1b0c67ec798c5dc93a17dfe1758b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7ade4a3686974f4cc1e2a71ec9e675c53a2d7be29adaca11275685c66f48244a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Braidy-Wu/dsh-conversation-minimap": {
   "stars": 1,
   "createdAt": "2026-08-17",
-  "etag": "W/\"e64fd036bb14886630ddeb2dd50325262ca12151177778a5a270525459eb8024\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c6f176dcc676b57146feb5fee65bdca784bf0dbb97c2147363161728dc605e85\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BrambleXu/dsh-annotate": {
   "stars": 11,
   "createdAt": "2026-08-14",
-  "etag": "W/\"f8f17c20e6cc0391ec027e81d6b84caf991a17ab573bfaa026b0663953e4e818\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"446ed9b63f5009c3806d432388904b243cc08e33bbdc89094f4af9f05b229b5d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BrambleXu/dsh-prompt-profile": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"69933255ec3fe5d71cac5e2ed48b6df7c0ae729289b60ef955909c0a8cf2529a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4afc88d5aa4617a65236c1e307247854552fb3c9a483e65daf655d9f0d720498\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/BrambleXu/dsh-revdiff": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"16f70591c45a22faac0852a87364e6597cc4066ebbc83bce97238b84d550569b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b4b16cf7c94094d12cbc6df1987aea08ec1ba294ccb1bf792078886e0d9fb0cd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Breeze136/dsh-kb-rag": {
-  "stars": 23,
+  "stars": 24,
   "createdAt": "2026-08-16",
-  "etag": "W/\"35338d294c8ed426be7d2248cebde0845aabc606dd3149c57aaa06f933f28392\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1851302da70367f79941a7993981240ece764f736f16ab138681aa28bc8e3e85\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Breeze136/kb-rag": {
   "stars": 1,
@@ -312,22 +312,22 @@
   "checkedAt": "2026-08-17"
  },
  "https://github.com/btspoony/dsh-advisor": {
-  "stars": 45,
+  "stars": 47,
   "createdAt": "2026-08-07",
-  "etag": "W/\"9ebda2617acb58023e155508d2e40fb1a1b79a8204fc18d092476fa6e42c92c8\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b28edee31a74978f1aa4c91f96f40c8f135cd1445b66292a8122645940ca3a25\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/btspoony/dsh-llm-fallbacks": {
-  "stars": 29,
+  "stars": 31,
   "createdAt": "2026-08-07",
-  "etag": "W/\"a203d915714d24e7276ec245dccca06eb2a4545af686ef59d90ddbb8e6004bec\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1cdc244b58a47b2e3cdc5e8a2f973916260a27ea9ae5fdf97e33d8f1a68c98cf\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/btspoony/mstar-harness": {
-  "stars": 74,
+  "stars": 75,
   "createdAt": "2026-03-06",
-  "etag": "W/\"67d12ba47417b695a829749d5777cfd3a0e8bc9d3180f5c95cf5978a6d2e2fa1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"cfef2354f37c6359b63e09ae3b88972874ac0179fd3fc5bf21aea5600df04947\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/bunipai/dsh-balance-guard": {
   "stars": 0,
@@ -344,68 +344,68 @@
  "https://github.com/Buyi-wsgzg/dsh-sidechain": {
   "stars": 15,
   "createdAt": "2026-08-07",
-  "etag": "W/\"52fd7d747c67cfa0c3e480900d93d96f4a243ffbb56b8f6e5964de8f94c5ce2c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"924da79969132e393b2e9a3835d6d7fd46ec9f306e9ec9bb3c4e37f80f8681a2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/canghai666x/dsh-news-plugin": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"91a2aabee18418c7d2045cd2ee8e423a15ae49dce56798de217470364f7bdad3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a12cfef38684aca2d18d8f2720aa92463cd01675975f545902d77115650ee64b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/CanglongCl/dsh-web-review": {
   "stars": 37,
   "createdAt": "2026-08-12",
-  "etag": "W/\"19dfa44b31ffed50bbd2c6c60dc8aafd1de6ed343541f85f994ad20f858be2c6\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"471193b123535e4b170e231c3e61f93943ef1ed0c5f86e82796857d8a50af8f2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ccch1mneyyy/dsh-TUI": {
-  "stars": 9255,
+  "stars": 9837,
   "createdAt": "2026-08-13",
-  "etag": "W/\"f829b94a58cac0ddccb4a0cc39c77f502358f97f07af2c5ff7a72a80b2066338\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"52520e0ab1a9f28cd54cfa9cacce649569c60721da2644852f4ded998f98f7a7\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ccq1/dsh-side-panel": {
   "stars": 16,
   "createdAt": "2026-08-07",
-  "etag": "W/\"bcd4010c990f5f3d405929dc368b9370e7ac91bf8b3216c0e67bf5466e700b16\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"0f69a91b21a44488bffc502149c9ccde569e26d61348a0372602e0d541eb7311\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/cdxiaodong/dsh-guardian": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"22e1aeaa10d6f1163864e7dd5f14417ac390379d90d9157a6a43e2ce3a2fa0ec\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6884af175bcf01ef9f5d4322d4bd0d33cf84d2221aa1397204078853a4d613d2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/cdxiaodong/dsh-island": {
   "stars": 9,
   "createdAt": "2026-08-15",
-  "etag": "W/\"a3315c99d9cccb3a1c71cd6d7a5190a1bc1071b91f3517d14f889bdb71ba1a87\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e6a654eed5ff6e8e75fd779e2d6cdf9637b509cda75bc0c9621e97122e284f0f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/cdxiaodong/dsh-llm-inspector": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"fb4ed337881d449ead51b8e10754712f132e51f2fcb279242f55d2821a888129\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"677cf9a9d768105805cb0bd8ed48bb212695c137c55168f43bac7851a497644f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/cendaifeng/dsh-learn-everything": {
   "stars": 7,
   "createdAt": "2026-08-13",
-  "etag": "W/\"a69201cb88d5e8b8096f311d967353a9275a6a949e8cbb082432bd77c6503c48\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"113e2a4ab6f9f35a7a86effa2f2fc8d636dada48cf6debc6ef5bb373286ebc39\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/CH4ACKO3/dsh-harmony": {
   "stars": 21,
   "createdAt": "2026-08-14",
-  "etag": "W/\"e714a8f50c305b5cec0a1c27f55bf36945117435d054120f73555d3f5d39dcff\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7a1424c0a139a2394e72f27d8679ccd4da3c26b02ed67c639e63904ad50d361d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/chenproton/dsh-history": {
   "stars": 14,
   "createdAt": "2026-08-17",
-  "etag": "W/\"09a70acd1cbeb748d0f9ced66dc88999b90703eee51d271ca661b528791a218d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e066783eea3c9a98725f67ec4045fa6e2b26b99c40fbd1531f4c36f60acc570c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/chenzhi-clude/dsh-hooks-pack": {
   "stars": 0,
@@ -420,82 +420,82 @@
   "checkedAt": "2026-12-26"
  },
  "https://github.com/Chinesezjc/dsh-interconnect": {
-  "stars": 44,
+  "stars": 45,
   "createdAt": "2026-08-13",
-  "etag": "W/\"ce8f5323f53db0e117ccfc3c9b2256782dc6d3ba642307dccf40eb7a9f1e3920\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"2d7c4b92e56a7c79e1dc57bd4fec3e89c45d51f66d49e1194078f629d13ffb09\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/chushixixin/dsh-harness-mcp-server": {
   "stars": 18,
   "createdAt": "2026-08-13",
-  "etag": "W/\"750f1232a1ffbf080c4ef850a902715a48ada63350cae38aeba678c8fb1057ba\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d2962412c8461b2a79295cb88319b5330283448747e264fced2218aebf7c7c13\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ciceroyang/dsh-report-studio": {
-  "stars": 2,
+  "stars": 3,
   "createdAt": "2026-08-14",
-  "etag": "W/\"cbc1ef44159c432e04c101f8663a0a73f91740b225d5f5bcbcaf4a0149e64fc9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"67ad54963b2e23bc04cdac24f9cbbc4ce4daf9c9a90fa1085d452803bdc2fe75\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/creght-dev/skills": {
-  "stars": 10,
+  "stars": 11,
   "createdAt": "2026-06-15",
-  "etag": "W/\"50cf2798611965db74f128a486c9af72a693991d34457a3313961184a64e79dd\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"836f65c603ae31e3811de9cb7ef4341eecf749373f5c0f813558f27531146283\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/czm15053/dsh-peer-link": {
   "stars": 10,
   "createdAt": "2026-08-14",
-  "etag": "W/\"b84236c4c26c0e14bfd5f19ad22e701cfa4b71c369272e98a7d5f2e5474a4962\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"dc751e2f8bfa11de0b2341439974cb71df4161f4da5e7b49eada9de6cfe64aff\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/daetz-coder/dsh-multi-chat": {
   "stars": 7,
   "createdAt": "2026-08-16",
-  "etag": "W/\"efc5f2076cc6225a5a8ca3d6ec710b35233d425df94337df781a3c20dc78fc1b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"32d03cef2e8fea87f59bc61a2d29287ab151d807a4923b8f8961a1391cfb0730\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/deepseek-ai/deepseek-harness": {
-  "stars": 298047,
+  "stars": 301368,
   "createdAt": "2026-08-13",
-  "etag": "W/\"0cbc4da3b19138df652e10943bb0c24d036e4bd5c0eedd1c6d4b10947f50f676\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b80bc491dd96cfb28f7480fc81465e5d4cade6e1ba4c2570b72dfb87ad8ea2ef\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/dhicoc/dsh-reverse-skill": {
-  "stars": 641,
+  "stars": 669,
   "createdAt": "2026-08-14",
-  "etag": "W/\"564d1d701aede6572384ad0bd9542bbe493738e1dc34959e70e71f4e614651f0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9fedb17209f6327de0ddbd0018362296dc6a5d72989c21eb8c1d418ac9b88b0a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/DietCokewithSugar/dsh-user-experience": {
   "stars": 22,
   "createdAt": "2026-08-14",
-  "etag": "W/\"aacefc39756cdf2d8361ab77ac8d6cb5867cffce531d59ad1f27ea60e96e0394\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e298637e4d5b72c3f7119bd50a0bd5842fee9aef04f65628d12ec27e0ba4acf3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/dingyi222666/dsh-focus-chat": {
-  "stars": 20,
+  "stars": 19,
   "createdAt": "2026-08-10",
-  "etag": "W/\"434600b448c4a36c473ab5dd41e18ca8f2045c784b3466376ea7af46fbc95c57\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"12c2a299faa973d3fe4fa7b3171704d1cf881b1e07ffb186f90de51b0466a038\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/dingyi222666/dsh-session-notification": {
-  "stars": 38,
+  "stars": 39,
   "createdAt": "2026-08-12",
-  "etag": "W/\"fa469201d604057b2400a16a415d948d66245c32f1804984122f066f199d32a7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"084e436f8a8f70d85ac8c0cfade0c429fa85063b7d828cff626c6c47897ed6d7\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/disyli/dsh-tool-call-stats": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"43b6a9b810fcfb69040fe72dc158c88ede3c483e67ebc71ae0326e7b1c847848\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ad796fc86fc67ac927b6e123f58a20478cd4190ded2db7a0bbfc6fa7452a00d9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/DoggyHU/dsh4vscode": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"7a4330a9ce41f8d9d15d4abf29a1fbbf5a8210e44e8513da6ec1305b7c61e0d5\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5192ade93608344f626384ab06f9aad4e34cc54a37cd57b152d4054b74e22b49\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/dream-num/dsh-univer-office": {
   "stars": 815,
@@ -548,48 +548,48 @@
  "https://github.com/dsh-external/dsh-vision": {
   "stars": 32,
   "createdAt": "2026-08-05",
-  "etag": "W/\"cc4380619ab7147b4a8977c1c3324e30fce4162c0e658fb52d5b1e36355dd78d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f8826345f71ae44b16b4d2318a8b34ba1793dfb182f996180188336fb7db924e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/dsh-external/dsh-web-panel": {
   "stars": null,
   "checkedAt": "2026-08-17"
  },
  "https://github.com/dsh-market/dsh-market": {
-  "stars": 15176,
+  "stars": 15624,
   "createdAt": "2026-08-14",
-  "etag": "W/\"24886d4c71db8cedc960bd2a631c48212822ab89ee1b3f1a3b680deed7e6215e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"fd69b5d92360b2d0cbc60631cd71bc569e204d263f6bbf777da951fbc85d57cc\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/dylan121322/llm-adaptive": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"d2533e076edd11efc0ab227cb6ecaafd5724243f1eb5bd225348e7fade53e85b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9c468025f97877c32bdae8b7c75921cf4c8b63f46c6bf15ecb7016c7620fa8d0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/edfrey0044/dsh-unarchive": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"f243bbdd16cd052ddf61615de8997cf1f7c33056e561d638f0ff878aa8ab6c60\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6128540398ee3174430f0cb1ec0244d322ec3f8d56fb1c67a0361d9f92db39a1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/EvilIrving/dsh-context-proxy": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a75d95cff87e48d2daa54649d225e33ea80a30a507104ea8b02e68ee1b0b8714\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5c4378309fcfa983f58469f089890914e8c82e7c80cea0180c3cec713a22627c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/EvilIrving/dsh-proof": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"dcb0e36c8f07d5064c21e203fb4d21181885368cc85ad84909024fcdf4421578\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9a9aec7743da1e3dafb7572d02b4d653885a31e011c40889727a8f0be13a3794\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/EvilIrving/dsh-repro": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"78a67310e3b05fc1690a80cac558b101dc78c7d0dc601ddea72c0a96b608d78f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1d61337a91596f2ca38df5acbbd624182e24ece969207e2a2043b091f205f01f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/fakechris/dsh-harness-ops": {
   "stars": 16,
@@ -600,188 +600,188 @@
  "https://github.com/fakechris/dsh-track": {
   "stars": 5,
   "createdAt": "2026-08-09",
-  "etag": "W/\"130ac631e8cbd4c8fc48938690ac27f0ebe5b45292ea54a804122708627e687a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6f44bb864dc1dac2dbe962302a87c5f517bb4daf9dffd3368da1a8ee388aa454\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/fishxcode/dsh-plugin-deepseek-balance": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"0de58b06af0aa36fc5b5629d83a41410c6a0e63324681994de10aca047347993\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8726c1ff7868429e50c0f302907b1e4595d6e6248aab46124faf1229e6c57c95\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/flyingtimes/dsh-trajectory-reader": {
   "stars": 3,
   "createdAt": "2026-08-15",
-  "etag": "W/\"376c369b107723c549f12c727879fa8d5713bd155c4a6c319926f0ae11354431\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d1c61995ea793ec62ad04bcfd8596846bcf7c957534ebcd71b0c66dd48f01d3a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/flymysql/dsh-memory": {
   "stars": 6,
   "createdAt": "2026-08-14",
-  "etag": "W/\"3c678664415b4681bbab2ad2f6e12698a4569a5ce2b27f5871d2d83703ed0926\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"09112e1f1dafd086fd22648e0c76bf6027e9195f55a3d959d6e8ffa850ecd655\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/flymysql/dsh-remote": {
-  "stars": 469,
+  "stars": 498,
   "createdAt": "2026-08-14",
-  "etag": "W/\"b70e2bd1df80e9e2b260d1922c86b9fabd4cd0a94316abd21d84cef4a43571b2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8c739a6bd888d87f0cdd4b2c16e102df7718e470c99ea87cfd55cb1de54e8107\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/FlytoMAYDAY80/dsh-pet": {
   "stars": 12,
   "createdAt": "2026-08-13",
-  "etag": "W/\"65ead4d600cdf9f9a1b6285d096d7e6cfb34ca5e6573052d5465ba25e3e856de\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"981cf899c3426a15fb48d839405dbb760c0a8635ba37e5075759297266012885\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/foolgry/dsh-desktop": {
   "stars": 8,
   "createdAt": "2026-08-13",
-  "etag": "W/\"3b614190a4cf894d1187e66dc4e11cdde7c7ad75765b378ab0bd22eca6b919fe\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"878ec204639f1636b6ebd073afc2b7d5dbf1bf9597490431c8cd285f58a8e488\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/forrestchang/dsh-multica-runtime": {
-  "stars": 94,
+  "stars": 96,
   "createdAt": "2026-08-11",
-  "etag": "W/\"11e7e344625a1776f786dbee920e9579e017b41afeb57855cf56be8839bf64ca\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c518caf9f3b47644c8840475832baebc672de09790384e7da9d169f8b83cff9e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/fountunt/dsh-session-cleaner": {
-  "stars": 8,
+  "stars": 9,
   "createdAt": "2026-08-14",
-  "etag": "W/\"f406cf8b0cf17aaba767ef040961001733c93e9fe665a4fc9be48513f200f541\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"07b336c2169507277799f38698974141acb87cff13913bc9f2a9b50d785f5800\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/franksong2702/dsh-codex-connect": {
   "stars": 202,
   "createdAt": "2026-08-14",
-  "etag": "W/\"46882a1843f0e1426618a45b31871828b3ee3bc500cdc8c38adb6b826e640b3b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4713fe0e6a4eb93117b2d654c86580c0a0a1ecd4a91794a175b69781f7bed521\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/freehul/sgme": {
-  "stars": 20,
+  "stars": 21,
   "createdAt": "2026-08-11",
-  "etag": "W/\"d1204232e60b1a576c984b3784001eddff6ae044415e1c50b6416cdf7b9e1d06\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b9ca3a844e7b4a9122ae4f2536a130a7ef64af00477fe60e4edc0aea98cfadce\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/fuhefei/dsh-sentinel": {
   "stars": 25,
   "createdAt": "2026-08-13",
-  "etag": "W/\"75d081365b01e28f7702e5286b343f477deb6bea6eef026cb15ff351fd9badfc\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8978f04f336bff120cd2d4a100afb507a73a8bf3cce6375f897cbed3aad40ae8\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/futongxu9-maker/dsh-msgrail": {
   "stars": 0,
   "createdAt": "2026-08-15",
-  "etag": "W/\"39b99d1f26e4703e9120a40bc99568788ec7d4c1a618e52e3af77a3a32efdd15\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b527b8ffdfb1f257564da8ace1936212335ef030784884af25791298e80659d3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/futongxu9-maker/dsh-path-reveal": {
   "stars": 1,
   "createdAt": "2026-08-15",
-  "etag": "W/\"211f8227b68e82dac8ff504e6ad0ab3b2569c72b7d41083ba887c8ed7ce44c09\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c294bbe759c20dca3084b05ea3749675f8e5bf025c14db7e689a4a5d0e84c44d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/futongxu9-maker/dsh-shared-memory": {
   "stars": 0,
   "createdAt": "2026-08-15",
-  "etag": "W/\"684eb8c02eda7dcf7b350d0c1416396b70633638ce611cef62bb7ef6c2a294ec\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7663ca0de72b073231dcbf9419ea5534b243fda2d8fc1d1267ab6245e6fd34c3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Ghost011118/dsh-balance-meter": {
   "stars": 15,
   "createdAt": "2026-08-13",
-  "etag": "W/\"5e797ac5caf45adef4ecdc81a9560a431012459acad228951bf6ddc4e2268ad7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9fe2cd7f245ea8752b158bef023a876d91778742b44ac93ca14b3ac4caac4f92\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/gloryxpnv/dsh-tool-vision": {
   "stars": 1,
   "createdAt": "2026-08-15",
-  "etag": "W/\"574bed34573d3543b08bf690eaf8b346f4412310cb9a5b15e00e761683d1b82f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"0d9266c980169149762023f8a834f910915a12ffbc696ff9e2625326f90ed3f5\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/gongyijie85/dsh-ponytail": {
   "stars": 26,
   "createdAt": "2026-08-16",
-  "etag": "W/\"4dbfbc627e98f5b58742c44c37a3e33d8fc60775e405e07b135aa932288bd5b9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"951f9633c0a2e7790f893cb0bad31d71c8f298965895559fa905280c74e9cb0f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/gongyijie85/dsh-repo-setup": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"4de288c0e8c898165d67a603594955019f07f24d460dd00d614626bfc9d8724d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ea4e3b4ef4d8f0481f1f99ceaccb0e45aa8a9db0511e99dd1870197d0ce9c26b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/gongyijie85/mattpocock-skills-dsh": {
   "stars": 35,
   "createdAt": "2026-08-16",
-  "etag": "W/\"ad9887426d9c4e30fa8090c9649e580d05ce44defeb65ac48a7b1fed4a1644b1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b8bd8237a693520751914ff88dff8ce055ee6467e351a91f7417e2aadef77973\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/gongyijie85/mattpocock-skills-dsh-zh": {
   "stars": 8,
   "createdAt": "2026-08-16",
-  "etag": "W/\"c0afa6bb8ee77a819e9206fef6b9203fe7e2083044635ae9b657c3e1e93708d0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"48432c24b7e21e38e901ed2c08e2b4bc3cd200099832a57dac4e60ce81581911\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/GooodWei/context-vista": {
   "stars": 12,
   "createdAt": "2026-08-13",
-  "etag": "W/\"28648748baaae863fc83327007aa2c8cfa61ebb72684e2badbf91f41b3289932\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e113fcdaa8c31a407ccacb87ba46263d385ad353b51f26572c3d922ad2818265\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Gumiho12345/dsh-plugin-net-access": {
-  "stars": 5,
+  "stars": 6,
   "createdAt": "2026-08-15",
-  "etag": "W/\"2f67853eea73b79e77d6c9c97b3a1a10d04bd2e39113690565d0ef06f9c189e1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ce621d151adc3456d56dadfbf868ef63a4debcb311714aaa28093a0bfe2e8817\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/gwrsfsfeefdsfs/dsh-skill-curator": {
   "stars": 1,
   "createdAt": "2026-08-17",
-  "etag": "W/\"a912a11801222600ef54e0a1126a0b01e7a0c04fd542b0189eac10f68b207e18\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a377f749da58c3aa66205fc478915b46046f0dabc038fd1a47062f44f5633165\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Han-1413141/dsh-cost-meter": {
-  "stars": 867,
+  "stars": 879,
   "createdAt": "2026-08-13",
-  "etag": "W/\"fee3ddb4682cfb7428d6b8a4f1bb0ef076e2857f8eae445b456e84945f8a596e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e9d74f9debab60d5751ce4ff2dd0a21c36c7e2b75a4b907374237332159ffa3a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Han-1413141/dsh-sticky-disclosure": {
   "stars": 2,
   "createdAt": "2026-08-13",
-  "etag": "W/\"c6d6d13d787e1250f87faf14da31eb0bb71d79222706d97534f8303de8527905\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f70f061616e2781ca64ea4edb29fb37c36703db64e97cbd62cf580ecc37a88bb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/hccccc01333/dsh-excel-chat": {
-  "stars": 18,
+  "stars": 20,
   "createdAt": "2026-08-14",
-  "etag": "W/\"f33e4506bfc9b92b355c0b897331b4c9e77e727daebb32c4958070f1c214b9ca\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"234b87adeea46e04ec0c94ee1fbfbdf59406880e22808ba8e2f78668c3a76c12\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/hellodigua/dsh-emoji": {
-  "stars": 60,
+  "stars": 61,
   "createdAt": "2026-08-12",
-  "etag": "W/\"b9fe90b13565a3d20447c197233e6cf260ddde67210883f87d28f2f6ef270150\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b57ea567117339adc457bfcef429170fd1987b89596a6514766554edd39b2a64\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/hellodigua/dsh-share": {
-  "stars": 47,
+  "stars": 48,
   "createdAt": "2026-08-12",
-  "etag": "W/\"5ce41eaaf855e69ac02d4c8eb3ada2923014a7898181ea92dffe86eb8a943993\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3218060bff3497eef4b9a883287366c6f0dfab70cc81598e1c479bcc71e7e5fd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/HuanLinOTO/dsh-plugin-d399": {
   "stars": 9,
   "createdAt": "2026-08-10",
-  "etag": "W/\"b06b9501bd1b8c214420bd05c2868455aedafdebdd4ab407064d6d2a82e375c0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f29d34496f7bd5b4ab7fc89786d733959603d24652745b2e04c923920621c8e7\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/HuanLinOTO/dsh-plugin-mineru": {
   "stars": 53,
   "createdAt": "2026-08-09",
-  "etag": "W/\"e6db563859f08c77141b398496ce4d020d7fdc9d35fce2c52c7c3f1e8160fe7b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5ce43985f3db85b60e3f5b1e00eedcc949d3ae3d43153df321ada5dd8e6cf699\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/huchunlinnk/deepseek-desk-rsi": {
   "stars": 8,
@@ -796,190 +796,190 @@
   "checkedAt": "2026-09-14"
  },
  "https://github.com/huiliyi37/dsh-tianshu-tui": {
-  "stars": 324,
+  "stars": 322,
   "createdAt": "2026-08-13",
-  "etag": "W/\"a7306a5691d2f52e0d53c1d7d4aa175133b92635191717a187716cc2c25f199b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e04642e77bd0ecc4833facf0fdf4a335b61bdf28cac7ef3abeec94f1ee21a338\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/hust-open-atom-club/oh-dsh": {
-  "stars": 324,
+  "stars": 319,
   "createdAt": "2026-08-11",
-  "etag": "W/\"259790decb5e8515fcc1d18f460f3e66138f8a4262c6f2c08abb81ea20aeac97\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"058347fb7d5ecbd8f576b2840f0662469cda128eddbac4bb28ad5b2113d768e9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/hyqhyq3/dsh-mcp-manager": {
-  "stars": 39,
+  "stars": 40,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4f0dea6690c22cd0095d806f9637553b8c3a63cc6336424690fb0db87e335d18\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b7e90ccbd71323d50b4b1d341b56f12efbe1f4cbe10ed65c64ea0ffd735505f6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ICCuse/dsh-file-memory": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"13fc19c9f11989cf230d9d0dc3cfa40a3bd7f94043290c1dee6c6fba7b51b170\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1cf21e2690f8df72a391e2d504ed71dc94be069f7d1eaa997bda3da773638ae4\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ICCuse/dsh-knowledge": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a325ec8d819fad0e6881e8045aaa0ce1b7c1aec0cc7da3a197b11fda963cd265\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f3ad85cc520298c98189f3166b4dcbe3b3caab98963512b44c0341d5b1fc72b9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ICCuse/dsh-pain-point-check": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"9b333139481d9d58f250dd6ad0a2f17be186a80eccb17bb8806d14269f145f1a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"943dff8b218b2b7da778596542ede1d129b6a6f4092b1a4ccfae97f03bdf777e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ICCuse/dsh-premise-guard": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"1ba96dc5728ddacbd9e4cbaf1b5a888980ccb2d52e98df594b154a06929e8d91\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a6e5fb684c8984d4da2cedebf7e138db80a09d8d1e58a2b4953043498b4eb910\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/icetomoyo/dsh_workflow": {
-  "stars": 160,
+  "stars": 159,
   "createdAt": "2026-08-12",
-  "etag": "W/\"367fd3d34bbd2baaddc2bccd820e282b3ce9808a8bcc793d8ca8f379dfac2293\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c30a6d4c450302d7feff8f6ad3a8c4ef995ea20c0fe8086f314ffc3e2a0b92e8\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ilharp/dsh-tool-approval": {
   "stars": 1,
   "createdAt": "2026-08-11",
-  "etag": "W/\"c61c7d82d7c48e700ab867f36c731be33afc80c27d9098b159bec24ec4c8d7d1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6a42147647365a221be35febb3b6cf9972acf37a62fc6fc1fabbdd06587f77d0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/imetn/dsh-lark-bridge": {
   "stars": 6,
   "createdAt": "2026-08-13",
-  "etag": "W/\"5e8312810ea3bdb72d4b89fb3cea06e1860949b2620964a38bac73fbe047ebd2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9d638715668bbbe22d8782ab517bf2bafa5be8a0719309dd24fe73451ef4ddc3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ink5897/dsh-theme-kit": {
   "stars": 2,
   "createdAt": "2026-08-15",
-  "etag": "W/\"b66d65fbf2e2437486d7e399aa8fb33e0d7a13cdfb696a9413aa51aea50bf608\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c1397fa40e1261848cd408b93fbbb5a312f99e3502bb06135733f8390ec7fa05\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/IWAIBAOLI/dsh-with-pencil": {
   "stars": 24,
   "createdAt": "2026-08-15",
-  "etag": "W/\"d8a63f553820034445940c53d2f15513a9b200507e04fd0aa56ba8b46c07c74f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"2cd129a1ab9baa9b113a3e2a65f0e8bf0a9fd5c220939ceed5e6147fa908a73a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JAdpp/dsh-whale-galgame": {
-  "stars": 48,
+  "stars": 49,
   "createdAt": "2026-08-15",
-  "etag": "W/\"f33e099980e596e14f014bbab80c4b11f0c7e9d153823268eb217aa37bb29b9d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5ee6b52ab5623a88a3b75c316d0361f8beb86a1d52cd1de9f1604c6fe85080cd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jayden-X-L/forkprobe": {
   "stars": 75,
   "createdAt": "2026-06-06",
-  "etag": "W/\"a6907976ea0ad3199a8e956b200e3995eab564541b9b64ed791fefc2c4be109f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6b87222ebd2909a9ca2ae01f8182c9c217246af57bc919a6c68f655266f539e1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-chatnode-wechat": {
-  "stars": 8,
+  "stars": 7,
   "createdAt": "2026-08-13",
-  "etag": "W/\"488c0f3665e95055de211dfb4b51677e32373b1ee7669e3be7b7acee50848219\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a221c11c7d5ef39949fbc0dd2c32d848fb44ae4b79911e76aada81f1042ad047\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-cowork": {
   "stars": 4,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e0531e7431b1d75e6c55131aa38a0793fdda2803a71ef6797d72d178028c468f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"069a6dac0906cdbe6250f854d6f85d181b4311f85537f8cbe6a06c7a88c4fe6e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-crosstalk": {
   "stars": 5,
   "createdAt": "2026-08-13",
-  "etag": "W/\"c62e252ee13e7d5e23d528aadcd1caf0412b19ef176d6145e98bc4974f639297\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7125fc7626ec631c64623d2a6fb2461b98bc78de61848e2566f62fa8e2465605\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-docker": {
   "stars": 1,
   "createdAt": "2026-08-13",
-  "etag": "W/\"d33247a6401d4c90dc4c3e59cc0fc7214fd695c8b596115e2466b3aa58c19607\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"729661e2a41fc969bd2ef22b84725149a65054cb00e28b9dd77c8f7545ce3f40\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-memory": {
   "stars": 1,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e16c67a1b821f623beba9ef90ab6ad820cc3e1c03a55168340f06fb1bf21b2f0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f74b949b7d2e311225cee1b1ba68a84a945a96244b053f70d93dac911e050f2f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-plugin-manager": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"27b1d0070b518593cdf7e9e181460c138684f67b17bd45b1da23195cee8f7fbd\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f6fea32ce4f5abb9eec11619e4927621e2b12f903865d3cc084597baf8a8b2e6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-plugin-manager-registry": {
   "stars": 0,
   "createdAt": "2026-08-13",
-  "etag": "W/\"9ff63cef3bfabf63c670e4285fe9a20272a80186aa5ccd5454ba1353580f005e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"52f32c41eb5f81d6eca9919c771baa1cf9654d4fb6980c1bd9d7c630dc26e4bf\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-polyglot": {
   "stars": 3,
   "createdAt": "2026-08-13",
-  "etag": "W/\"07722d0839f273fefe8cd7ca229d54c2c0316778ca36847a818674d5590e5d8c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7ffd1b8e0cb268af709faca91bda2e4c749e4b414045e621db156e7858e784de\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-routines": {
   "stars": 0,
   "createdAt": "2026-08-13",
-  "etag": "W/\"45835221a3634d335c3ced17a7049a4939649e35066c38c94721b79632a90efd\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"0354efedbdb1e07357f4cbeae27e57dc3a21922cedd11831f8ecf7f2eb599436\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-skillport": {
   "stars": 7,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4c3a8622e0861b671708dcdd304dec6d69ee95196bdae2cea23fa871e6702825\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"731db8fd1d056071bf2c88d5ebb7ac96be681a6b5621d8d6e5d1ebdcb1229d2a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-tmuxctl": {
   "stars": 0,
   "createdAt": "2026-08-13",
-  "etag": "W/\"009956f01d1e207540c21ff7564188680304c7d0f27e18c5e6c95e9079740950\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"67fcfd5bbb19e52ca69e3b90662f7cd16d77563e2e5ea62b494b91893ba8ef7e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jesse-njx/dsh-voice": {
   "stars": 3,
   "createdAt": "2026-08-13",
-  "etag": "W/\"51da27de035d0f39af5595dae9142aee455996af8c7b520a8100275fbbb3ebf7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a8862e4de0615d7ad16aac2e33fd0fd280a7b034a497a8b977789902e04bb3cf\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/jiangnanquan/dsh-ux": {
   "stars": 12,
   "createdAt": "2026-08-14",
-  "etag": "W/\"3c9983f6770822409fced83dcdcadad9850807d5b358a7171d51d1238ffc97dd\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5f32bc2a7424d5b7e9519c7dbf581f2a8be23f486b31297383d7bfea8de050b1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/jihongboo/dsh-apple-mode": {
   "stars": 4,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e7ca310a406f9ec47ff7484e348c13eb0e3391bbfc1a3683c51d94f7026832d5\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6eb721361d9bb2b3e02affbe9eb34e7257f4140f66b45aebe070f1babb07b9e5\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/adversarial-review": {
   "stars": 0,
   "createdAt": "2026-08-16",
-  "etag": "W/\"874b4fe1344d48e506613e2906348f0e29629422349466b27bad8422c8cc2970\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"78166d632c548e42d569b07660ec3dac0d42391d753ae938c833d741dfb81083\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/browser-automation": {
   "stars": 0,
   "createdAt": "2026-08-16",
-  "etag": "W/\"91aafa50928afb68fcbba85b653782be6038b413a0c433bc92cda0fe2fd0eec7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4bfa9c9f6aed9219b73a115ab9a797ec8f09cbe6fce8682756800ad174394238\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/codegraph": {
   "stars": 4,
   "createdAt": "2026-08-16",
-  "etag": "W/\"3ae71c7d4a81f471b30798b9214f57d6385131a8848b9ce508e3f619a0fe3602\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e6b3183f96d35c0cf4684094d49d19884f196cf805a5cf100892beb13a70d644\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/command-scout": {
   "stars": 0,
@@ -990,8 +990,8 @@
  "https://github.com/JohnXu22786/computer-control": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"117f3d9a7d038588831a8ec1d4ba58667dd738ef5831ced15615ab50f8a828c1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5e212286916895bda58a5f80e694c964fbcfd17872f8c5bb5122b26a86602229\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/context-pruner": {
   "stars": 0,
@@ -1014,8 +1014,8 @@
  "https://github.com/JohnXu22786/file-planning": {
   "stars": 0,
   "createdAt": "2026-08-16",
-  "etag": "W/\"9a7d1506dc65dfa41a606e9ee4b042164988c17519e99008be5e2d0e786ca18e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"437de8d6d5c01c58a7cf1f595380c4030cf34b6d007cf65bb5cdc95d568d7fee\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/fs-mcp": {
   "stars": null,
@@ -1030,8 +1030,8 @@
  "https://github.com/JohnXu22786/hooks-adapter": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"58705ee1bc7752a18641ba8555e89d1b9452f2a02a2f28dab157405960e9974f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9a892ebe225685dbd162c52e44fdf976c554ab9383c10bcd31d23a53bf5ecacd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/memory-vault": {
   "stars": null,
@@ -1040,8 +1040,8 @@
  "https://github.com/JohnXu22786/model-catalog": {
   "stars": 1,
   "createdAt": "2026-08-16",
-  "etag": "W/\"00b126e42f2e561f3216fd25bcbb4938e958163c86626be7e4dc7ee7ccb02c15\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"664e9d9ec157524806dbd01ea4355de63e41705c58dcacd6f5f360f99b39c991\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/notifier": {
   "stars": null,
@@ -1054,14 +1054,14 @@
  "https://github.com/JohnXu22786/safety-net": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"eefae4e242fcb939e98ffa329ef506398c2083d2a23aeafedfbfafb0defb2191\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a9a4700ed7807d36c6733eb2157ebe65c7c93817fce77427fe23fc54ee026d2f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/secret-guard": {
-  "stars": 1,
+  "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"8b55741192d6b4d8d9dfa082df52274a109f3057c5684a9af1d13e218a05f707\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"460e77e66684478a4bd156f20eb7c5470c3820a24916fea343c637562ba8251b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/session-titler": {
   "stars": 0,
@@ -1088,8 +1088,8 @@
  "https://github.com/JohnXu22786/spec-driven": {
   "stars": 3,
   "createdAt": "2026-08-16",
-  "etag": "W/\"eec12f59a10b02d357a0114117b27857a00c9f2dc91f508820e00e603bdea362\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ab0e9ccc31493a8745ea76a3b335651d84ba0b83be5823a21af4a1eebe39710f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/JohnXu22786/statusline": {
   "stars": null,
@@ -1102,14 +1102,14 @@
  "https://github.com/JohnXu22786/worktree-mgr": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"e98f5f571f28624431625bcffa1d37908927ef9dde4ca55a4c575a621ea3d9a0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7795b9455d353c9662d01e2f32689a48e3900a9bbe058105441d5cf7488cdeaf\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Jolly-J/dsh-deepseek-billing": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"1357b24ad4da73a88cfeabd79a073cd99bb105f967a4880facb89aadd0b35998\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"dab44b51848144581add829701e4c2a31bd301b5b8cb03fce28c3cef1c48e900\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Juryorca/dsh-custom-theme-import": {
   "stars": 1,
@@ -1126,44 +1126,44 @@
  "https://github.com/kam74515-boop/dsh-everything-oauth": {
   "stars": 3,
   "createdAt": "2026-08-14",
-  "etag": "W/\"2f9ca1696f4e5ac1fc3c6c119436d3a1a88e3693f2afcfd0723d13aba494358d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"be7e9ef3771430b50d5142d1041e054b8260d96007ab3858bf3af1ffc66fb842\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/KinGao294/dsh-skin": {
   "stars": 19,
   "createdAt": "2026-08-13",
-  "etag": "W/\"97ed81f88343d6e2c8645784100a3f3ae3e115e54e82a40b32025fe4f3c2f5cc\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"50313306585fb29b6e6866d031f7c8a4397067f40402a8f1daa1001b80ba7cf9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/kunjinkao-os/dsh-mobile-gui-agent": {
   "stars": 14,
   "createdAt": "2026-08-14",
-  "etag": "W/\"9d7545aafc9a82d8bc671c7a29bfc5831e75076a3f04837ef6c1687f51b5238f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"dc82e2cc3fc1090f7829c87200359c83e79b2022df7cbc31f63152994d5ded2b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/l541402398/dsh-file-uploads": {
   "stars": 3,
   "createdAt": "2026-08-14",
-  "etag": "W/\"d39e7d9d21c1a064f2cd3a571d236ec7b5c107a5a1324d624e78961124e9eaf2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c00448edbd166bbdfc26673b67271eb2f405ee240631add6c8f39fa7dd2d6439\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lak321/dsh-filetree": {
   "stars": 2,
   "createdAt": "2026-08-15",
-  "etag": "W/\"d06a50d3be29044fd81da37b40e0f0ffc789c21e62d63f0d2ac3666a65fc2eb0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4cc53e29f0d5b197a01d23a427a8d9bf6b126f5beea9e1eafd2cdd5c96c08486\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lak321/dsh-screen-agent": {
   "stars": 0,
   "createdAt": "2026-08-16",
-  "etag": "W/\"096454d0b07a560ba3bcb3188f3ee28da6d113cb50c13596a4753326cb34e896\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b77258035adeceac1049d9dc783ec0fd3ff85b6cbf634b44be0a0c631fad1ebe\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lak321/dsh-voice-chat": {
   "stars": 0,
   "createdAt": "2026-08-16",
-  "etag": "W/\"f8f2e75fda1bfdabdd89c052ba4b76a09576405ee87d8d5b3677f4df598717c8\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b0e366aa8f4b4c1d74e438607bff651afcae02b3f0847e85c148714b0e3395c0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lancecheney/dsh-plugins/tree/main/packages/dsh-deepseek-balance": {
   "stars": null,
@@ -1172,50 +1172,50 @@
  "https://github.com/Lanxing6480/dsh-galgame": {
   "stars": 23,
   "createdAt": "2026-08-14",
-  "etag": "W/\"d61b49413035737ca4bc6852c03027d0cd52320b13846e277f979471d599f176\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7b5e7ad7f625235e8cb6463990e7d69f0419f74c5e51bcc250efab2a165b206d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Laplace-bit/dsh-bell-notify": {
   "stars": 5,
   "createdAt": "2026-08-16",
-  "etag": "W/\"eaf21ada5536576f841b54e0f50d3d0e09d7c24aecbc694727aa23d0bae7502e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"404e4f1b1d2689fcacb6714b583295096c5177990bdcb45e700ba86407712512\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Laplace-bit/dsh-smooth-stream": {
-  "stars": 109,
+  "stars": 110,
   "createdAt": "2026-08-15",
-  "etag": "W/\"04e9a820ad04b3c2786061c7287b9b14a32ae766b4a35de1d9739fed5c4fb836\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"29d1cb0510634eab21d22d406f60ce4552ed5571fb33bc40a065e7daef60a60e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/leechen298/Code2Skill": {
   "stars": 13,
   "createdAt": "2026-07-17",
-  "etag": "W/\"fa97a31f3bd2480a555e945bf9060b8ba8adf9e835445ca1f5740211a43291c0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"691a16f643750c69c1b1aacf8e354cb0b761419b3e76e043000aee5bbd23bc0d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lehhair/dsh-diff-viewer": {
   "stars": 24,
   "createdAt": "2026-08-12",
-  "etag": "W/\"a6409c950ae29cba533384a51ede579c1fe736aa89a1a8ca65f1a791b6920369\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"741b35e80eece9a3aa0a654345521a166f13f957861b96f79a43c98bd1e9142d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Leon0555/dsh-lan-access": {
   "stars": 13,
   "createdAt": "2026-08-14",
-  "etag": "W/\"5e971b93393e27f13a81ec8439acf6e6051182f4b9d91f48be842c84a42b1a0d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"25d26f6875559f3f963000a80c5bed55d9bf6b153c8a0ad4f762a34c38b87eb6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Letter2025/dsh-approval-llm": {
   "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"ac42dcf745f55293a3568d02792246c2b2c4b622e8af104edb242a60cdee7af3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"2564820884fd243dad7d0c288016779eb3862862e63a4b6940d106b8f5285453\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Letter2025/dsh-model-failover": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"af89ec168734f1cac34a4c1dc4a59999bb03aba9b95d0979df1197beaa78edfe\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"dd3e8b4d90885e74386766f70d71fec0c5256ad2a81fa25a1e8b885f7dce9b66\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Letter2025/dsh-task-worktree": {
   "stars": 2,
@@ -1226,44 +1226,44 @@
  "https://github.com/lhh010/dsh-minigames": {
   "stars": 37,
   "createdAt": "2026-08-13",
-  "etag": "W/\"1ab128973b1c87851264acfa5857a054eb6cc0a543252ba0fb358c4458e2299b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d195726091295a7f325595daf3ffe86db7a2d6781360046c5c3f74b8bd56bac7\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lire1131/dsh-undo-plugin": {
-  "stars": 214,
+  "stars": 213,
   "createdAt": "2026-08-14",
-  "etag": "W/\"ea5e169b5abd10df48e4fa64df8f5dd265e65fd61b23b93408ce1516cd8c7e54\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"bc8d10206324c7132009d3907590d78139b6a5a1fdbfdd018be5d6abdd3b4625\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Liu-ZA-81/dsh-theme-firefly": {
   "stars": 36,
   "createdAt": "2026-08-16",
-  "etag": "W/\"d17ce3b78905879c06d420742b14ea2b3efbf9878f71c39023238d66e5fbdddb\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1b2861f804e2d6e8f72da5d8506478310644e40b69bbb18ca0443a0617251105\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/liustack/modlens": {
-  "stars": 5210,
+  "stars": 5230,
   "createdAt": "2026-02-22",
-  "etag": "W/\"d479c2496112803a4274aa25e4c1f560c7776d41516e43809d8294bcf2834c45\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a3d00a591236dbea0c1962eb68460ddabf7454cf1e1d06080304197435fb3f03\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/liustack/modsearch": {
-  "stars": 1117,
+  "stars": 1128,
   "createdAt": "2026-02-22",
-  "etag": "W/\"20b4f086a153b646b588ae777d37940fcefd8508cae04e39135ef090b369c920\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"070bd46ce98659e7d17307840a0c64e40186ccf0508316ea30b9b9e96e88f0a9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Lixiaoyiao/deepseek-harness-action": {
-  "stars": 76,
+  "stars": 78,
   "createdAt": "2026-08-14",
-  "etag": "W/\"8cf77920ce7bbeb0f3e48828bf579b6bc7e74e48aeb987de5719dbc049d099a3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5470953035eb90f004b83f5e15660f497fe37060a9cbcb71cafa542d0b400c59\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lkdx0220/Genshin-odette-skin-dsh": {
   "stars": 2,
   "createdAt": "2026-08-17",
-  "etag": "W/\"6d86ad5eeafec76dd19a1e8f893147f8e61ce1a6da3f32166f6c893cc3473d21\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"27a001702b7ff293bcd876972149ca9f7721bda60f83269bd9de93e253ccadcb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lonelymoon87/dsh-code-intel": {
   "stars": 0,
@@ -1280,86 +1280,86 @@
  "https://github.com/lonelymoon87/dsh-guardian": {
   "stars": 2,
   "createdAt": "2026-08-13",
-  "etag": "W/\"f74aa42f69c732bb6ba3d9fb090c81c62f51d1682445c0bf3f64ce135c934798\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"721215fcb367b2ba80b6b3b366bc3f2a23ff04a481e233669b3a2a1096ee00f4\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lonelymoon87/dsh-specflow": {
   "stars": 5,
   "createdAt": "2026-08-13",
-  "etag": "W/\"0d593ca174c4c2de96820004b174897c8b082aa4df9c76fc510610db7c9e9898\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4d51361c32168e77414aac6fd6ad2b192515e5c8ab53ea65a5a397f5d8b2e230\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/LoserFox/distill": {
   "stars": 27,
   "createdAt": "2026-08-04",
-  "etag": "W/\"ee72c1f07bba27ab0d8474566dc73c20ef44a8ec377d1cd2d56ab34cf2ad3fce\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4078a0b4db292cbaf0d04dc07e96d1b068190109c8c9858943e0c6cc9b40b9c9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/LoserFox/dsh-git-identity": {
   "stars": 6,
   "createdAt": "2026-08-08",
-  "etag": "W/\"4587633eb7ce4f53a24917dd32c8b5091dc1fe123139299f954ef7bbe5df562b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a2a61a4d6b0ba5c4f88b6a4ae580850d1c580ea30818e1f7652ab9d3da730f8d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/LoserFox/telegram": {
   "stars": 7,
   "createdAt": "2026-08-04",
-  "etag": "W/\"978cf6177984f7617b09c591d46a595d2b134971f723840dba74690368e72ee1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6df8fd147d3c46066bea7a8297b8bf06d2ef70ca34d1a8ba58dbfd6ac66e9b00\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lqhl/dsh-pi-tui": {
   "stars": 2,
   "createdAt": "2026-08-13",
-  "etag": "W/\"c7f911d35c6d263c1abdaaf9c84c3bef87c730a61d6425442a87ca4165607658\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f4813fcdcaddd9861f97e492a5a56d6604166842184e6a1f948b11e35d8bc70a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lsjspl/dsh-plugin-grok2api-media-tool": {
   "stars": 3,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a0a17476669fac1c64fba246a454e0e6454f6bc48854054a3b3e433c5789b01b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4c4aad23b3f83fe495b46ec93df615c949d7dccb4db47b0c33e19a5986bf7112\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Luaphes/dsh-web-attention-badge": {
   "stars": 6,
   "createdAt": "2026-08-13",
-  "etag": "W/\"89391fbcc33fa0bf8c7ad933749362e6b245b561a6f3ec2cc335d042d9087dce\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8559e577eadea6fe731c7a594f6ddc10295a9aafe9d3a7d44a63db06f1b80ff6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Luke-Yong/dsh-plugin-knowledge-graph": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"da504f5350bd85aa1216c5863d44c7ebb48523df5bd3db6e30520e3f49c79c58\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7347bb4c32414d41ca9039337d8b9de2cb1f3925743d41b20d5c074358c4d13a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Lum1104/dsh-browser": {
-  "stars": 1257,
+  "stars": 1273,
   "createdAt": "2026-08-06",
-  "etag": "W/\"db4289d1fce4fec3eb1a579444f58d8199eb27bb2d8cd664670f5f2d856660e3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"86b5791f3e2e032da94e2a15c1d43561823200a27a31d5b78500949e5f16d4ad\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lxj808624/dsh-tool-git": {
   "stars": 6,
   "createdAt": "2026-08-13",
-  "etag": "W/\"fb6befbfde737df6a4f510f7cc2ef00868b8a253a6ef5fb5e39e9d0a3ec90a5a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"2b70996a3b7d66b3b885167d9343863e2cba133771d5ba4272675c89251ebe52\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lynx-gt/dsh-subagent-cwd": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"e4d2591c78ff4d34085073bceb79ccbd4f2714f7d49f2fc964681cd4f0a192e2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9367ffbaa65506e71d93cb653e01fcf32cc7453f6e0b6e131f439f9ccd46f523\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lynx-gt/dsh-subagent-tools": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"06b0e084f817a0c1533305748316d0a0ea0b6a73ce0fedbaabb383fc0efff44e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c87e75f502e65290445b7bb68c3b7aa76fad5c611d5607457f107cbc06253cf9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/lzszq/dsh-scholar": {
   "stars": 65,
   "createdAt": "2026-08-06",
-  "etag": "W/\"cfbc92fabb02c106860aa039f66c573e8e81154be3ecceba4465663b5e447380\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5e205a88f671d969d4fe5dc4a30a76eeebb358ba6838ce90ccce7ca5ae64ad92\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/maddogfinance/dsh-trading": {
   "stars": 46,
@@ -1370,92 +1370,92 @@
  "https://github.com/MAXeaglet/dsh-bash-terminal": {
   "stars": 24,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4a7724dbafbe308ac52ac452f40950d3612d0773661c006d68ce799b993dd60a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8222a5d34a4d2231408261205b5dfdefb7db25dfa802efb33333c2effb78bc2a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Meredith2328/dsh-sticky-note": {
   "stars": 22,
   "createdAt": "2026-08-13",
-  "etag": "W/\"f455b88724131db23473e76dbd4f22bceafa4ea0ff5ed0b53285207505fa5f22\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"704da135bb2117af3a3e5b546e37f37cb78b390077f55c833770bab6a75088ce\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/minybear/DeepSeek-Harness-Pet": {
   "stars": 6,
   "createdAt": "2026-08-14",
-  "etag": "W/\"b93cee90701b5202687d4f338e3430d3f3ce4f4a78662e48610362b0d3465da7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c2c36b16e023465092cc30c11006047d3d7aca4607704ba655940474f38638b6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/MiraculousGarfield/dsh-ops": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a8801a9edc651e4bceccd844e2fb387cbf12c1c75ef20808eb4f84d13c7772d7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3ac42b14f3478869be24d48567fb4da047d2000757c8ddc91443719b97098c56\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/modusensus/dsh-mneme": {
-  "stars": 279,
+  "stars": 283,
   "createdAt": "2026-08-13",
-  "etag": "W/\"f673a43e8a9e185b42c3a78431ae14b09fc96cece6aac1e184203895f994f9c9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a1df973c99027b4132fb2cb2a4c3e31cbac4ffcf48dd06bd59c8ed12b3b39219\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Moeblack/deepseek-manners": {
   "stars": 14,
   "createdAt": "2026-08-11",
-  "etag": "W/\"742b5305d9e31f77bd6ff2e29cf158e9aa9b20157699126023828075bf4eeace\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"eca6d85671da292414c8dbc218308a430f83c6df6c799d9a3c44afd41c471c6d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Moeblack/dsh-message-edit": {
-  "stars": 58,
+  "stars": 57,
   "createdAt": "2026-08-06",
-  "etag": "W/\"ef1e8e7c6aa9fd0c82a021a98a53af036ea59bf6bc3cd7a825cd9f4f24acd8c2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1a626be2d820d1dab98e6609db895b72fc05e63f1f8535bc7a07c0c4cebba074\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Moeblack/dsh-prompt-studio": {
   "stars": 3,
   "createdAt": "2026-08-05",
-  "etag": "W/\"78c6d2d8938c81912406bee603a2b04c4dcb3b68386ffc2015f7ecc04809250f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ba2b3b9c71c5b608c367625a0afd76d4bbb55725981353432992a248283a60c4\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/moon09300731/dsh-approval-gate": {
-  "stars": 115,
+  "stars": 117,
   "createdAt": "2026-08-14",
-  "etag": "W/\"2402ca58839e14c154b7b010cd18df48a86c67608f642c93380b8cc28e01caf3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b7978bfff9c71f7f257c7633803dfb2f20c02d29438314d42d7aa35dad79ab16\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/moon09300731/dsh-vision-tools": {
   "stars": 3,
   "createdAt": "2026-08-14",
-  "etag": "W/\"fb22f6edc935c7737b364ade9c8d0a4e8a2f5579c6d01f629fb9ba36044e3db0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a6deba3802a5d5f83b9ad35f2cc05ea932376862bfe76b1c2b9cba7fdfafac05\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/MysaDC/dsh-plugin-description": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"5c1cab14d7ef5e71965140236a18123aefb719ab05f88c59dd92382fdcb5b6de\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ba948db85bc6bbef1ab8271b54f65456cb10509756816b71e29e18821e72d383\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Nagi-ovo/dsh-ads": {
-  "stars": 754,
+  "stars": 755,
   "createdAt": "2026-08-09",
-  "etag": "W/\"13cd7bc3f1ec95fbaf2b840acf153a58a7c73a43b6ead95fe85c8a6451e3bc59\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4bcd2ae2e925427e113825ed7a84d43dc1920e184a3de8910a5cbb671f4428cc\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Nagi-ovo/dsh-visualize": {
-  "stars": 359,
+  "stars": 361,
   "createdAt": "2026-08-13",
-  "etag": "W/\"716f2a6ce9497de0586c747365c8c8aaea6a9c31cb7d9a47c97825813def3b91\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1da9386abf3a3e0e72a70554f5b0f67b85d6ad92e63658dedc05a06fcefe24cb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/NanmiCoder/dsh-agent-teams": {
-  "stars": 3411,
+  "stars": 3494,
   "createdAt": "2026-08-12",
-  "etag": "W/\"61da08d00d4316799c71ccb8c1a0ff876267e5a4a77ad7e387b8f13e54c3ec95\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9e7cde95458f184e9aa490a6a8c06f42b6c76fd7c027a99670fc64792167ccfa\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/nonewind/dsh-spend": {
   "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"2a11ee29a787bcefaf135d770164a8a2ed6c5f2aedeee89db31a3df6bd16cc7f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f87e39741d464962224e635fa271035bf018f99132e98f0655a9cdbdc9bfa6a5\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Noob-stupid/dsh-plugin-hub": {
   "stars": 139,
@@ -1466,248 +1466,248 @@
  "https://github.com/nowledge-co/nowledge-mem-deepseek-harness": {
   "stars": 9,
   "createdAt": "2026-08-13",
-  "etag": "W/\"8aae8080d3f280873727c6941542296c8b9cbf5b70965f120ad7fa5862dd0843\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ce2121df1509c80d9164eaf7ee75360c74ed3029ac8726f926d6bdf0b4a3963e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Nwflower/dsh-chat-import": {
-  "stars": 348,
+  "stars": 352,
   "createdAt": "2026-08-13",
-  "etag": "W/\"af10591faa47420554e2de8af4d1425bdab0b14b4e96e7f2adf351ae79b97c45\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"37af32a2018d0510390bdc91c56828ce648f480af51bdf4c5edf44c324f85b1c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Nwflower/dsh-file-claim": {
   "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"7cbc4d1527961f6aeb76a0d9b40dba4eaf73e9edba818dec3e9d837ff9a6abbd\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ddcf05eb8d95a66e51319863df56b14c049d923e846cdb161e0ef83da63e113f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-annotation": {
-  "stars": 175,
+  "stars": 174,
   "createdAt": "2026-08-10",
-  "etag": "W/\"42b9d652aed63222099e99010a07d737a0ba1d361bb9ea1247a74d7eeef0ddc1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"316f8020adecef4b1cc8ad9545c384c846a63f36af9a35f7841f3e4e028324e3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-at-file": {
-  "stars": 582,
+  "stars": 583,
   "createdAt": "2026-08-13",
-  "etag": "W/\"b532bbf461723d568916071c7689b2638ad88782203f315dd98e84e50b0f0fed\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"48bc48b979a838baec8b4d53781a799c281422996cff945e9d4b49fffbfcb627\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-auto-chess": {
   "stars": 2,
   "createdAt": "2026-08-10",
-  "etag": "W/\"aa9047ad85aef524877f722ce505c20370ecc471b06ed24928c599a3b4b664ef\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8ac0a2039b050f596191ad4038daca750354633bd16ddbd7aae816a9d827ce06\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/DSH-better-sidebar": {
-  "stars": 5541,
+  "stars": 5589,
   "createdAt": "2026-08-07",
-  "etag": "W/\"b388bf4ccb15e22ce35f4dc86620f8cfde8e7f187bb9b52eb94d1a0b9af752cc\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9c5b4da3bed7ec289fb08f70ffad2313011f21b6ea0af3201297a8490f8d6ef1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-custom-tool": {
-  "stars": 23,
+  "stars": 22,
   "createdAt": "2026-08-13",
-  "etag": "W/\"47bfb7d43e3a4cbbdc2d6fd6794c347fd3716843f97a995d6c2d2c69d5cb94ee\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"308734d38c328c6f6fcf4bacbd14b77feb00b2415b7c1244163093b5dd75d86f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-data-agent": {
-  "stars": 147,
+  "stars": 146,
   "createdAt": "2026-08-11",
-  "etag": "W/\"fedc2fb83eb9f446d87b3b1f064d7507dafc1a68a834d425a3fa5edb53ec673c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"54cfedafe82331c6bb18ed7010e5d3ec5fe315dc54410c57c28570160c7a4389\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-deep-research": {
   "stars": 35,
   "createdAt": "2026-08-06",
-  "etag": "W/\"6406534a0f09212810edbb891f2a907df5de979374f63e521df471223657f780\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6677dd17c86d733a8acf66b76bd707c7f433899e50b79772f65bbf7498773afc\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-genui": {
-  "stars": 1173,
+  "stars": 1198,
   "createdAt": "2026-08-13",
-  "etag": "W/\"723a2bf5a82caf5f8c5bbd1ebb6fbcd58cda116eb0de250cd08a55966429092c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d49522323d9ac88df5cd18455828ec213e74451a46dd3b0cbbc01f994bd281c9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-gomoku": {
   "stars": 30,
   "createdAt": "2026-08-08",
-  "etag": "W/\"270f56900625c48422d7b4199317050f236711d16d14145acc474e2aede6d952\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"932bf08e56201d0677e91151c32d67f7fe3f7e543ac7e50d37d573c8cc3df974\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-inspect": {
   "stars": 7,
   "createdAt": "2026-08-06",
-  "etag": "W/\"c3dbd2eb168afb2c790ff1c6ac41744f6257af0e1260ef859739bbb175fb854a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"081eb410be994f4977082996666cd9bedfab8e051f76b4655ab218b44e1c0e0e\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-kb-sieve": {
   "stars": 4,
   "createdAt": "2026-08-11",
-  "etag": "W/\"0e932d3790e70abaa85d4c81fd46d0aa06c9642ffaa11c8c511b24ea3f9a6181\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3307cfa5abd5c1698c9a3b7b7c91baabb40992af59d0319cf4e1b45c7833397c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-mnemon": {
-  "stars": 1296,
+  "stars": 1366,
   "createdAt": "2026-08-10",
-  "etag": "W/\"2c861bc7f185ed447b1023cc16e66e2396ee967e8810ca4d43ff5dbd71d8c7a9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5c3e7c1b4379a09114d8ac6edf7edffc9e4def485133bdcaf29a9e54bcf58cd4\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-notification": {
-  "stars": 96,
+  "stars": 94,
   "createdAt": "2026-08-13",
-  "etag": "W/\"2377fe8bf323c74eea4bb57704dfb5c085e9c8a2cc183425cacb9f8c86ab1393\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1abc53d17af6de72706f59471af781764a4fc7b93bd277fc1bd1dd0ccbc7c955\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-open-in-vscode": {
   "stars": 53,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4d65a885b4995cdb7c89429c89faffb3d79be7b0f92d1c8123cf268280e51f9a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f239ced6daf2e8d151e5d8c00735ce178af982876f4114ad74a44f034631dfe8\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-plugin-check": {
   "stars": 25,
   "createdAt": "2026-08-08",
-  "etag": "W/\"5757efef5ad3f3271db565e770adc791219a72a3934dfd48bc4bf3d532acce80\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"0efb8fc54170cfc0fece1f70973bdf5347136ba7671bb4fe1672085a473fed14\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-security-audit": {
   "stars": 17,
   "createdAt": "2026-08-10",
-  "etag": "W/\"a5a283ea4fa279dbd754f7a5de87ed77c4d617f2717510de312f29e31b9cd4db\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8dff878c3384030131f2a549b40b8cc70d36491c4ae129d06552a7d704fd1fe4\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-session-health": {
   "stars": 9,
   "createdAt": "2026-08-08",
-  "etag": "W/\"cb98e50db7ab95ebb1603658313692df3af348f1b682a4618cbc6feb33f8ef84\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d8c52e280b99fad3497c62b80a1f29626822924c3a24d6af4a4e8dc230d3bc74\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-calculator": {
   "stars": 8,
   "createdAt": "2026-08-05",
-  "etag": "W/\"d245e1d31917a5cb592dad98daf95d547ea2e59451dbfa40b02f3061a43fe96d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d3e782d5f4ca26ca67245aa99d15a7fef29b9d8b592cfc3fb6606b736fb4a270\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-csv": {
   "stars": 3,
   "createdAt": "2026-08-07",
-  "etag": "W/\"0021e4c2394acab420f76742e2163997717bde5841fd2ce4429b0f651d7b8bcd\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"acc941a9f65fb425036812cc15ab611bbbc0e41ed7f35cabef7907ec25e3842b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-diff": {
   "stars": 2,
   "createdAt": "2026-08-09",
-  "etag": "W/\"177b5d15c2ad6dd4217416ab54c3c941612708643f38a4c3892a7ebf37167bd8\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6ec23aaad27444466fb185c2b1419de0731242bda769817452fc5d6ab9c36622\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-encoding": {
   "stars": 3,
   "createdAt": "2026-08-06",
-  "etag": "W/\"9c4cde79e571c0390a64392661ef19f63f39585c696938ba9a99e49390f6c5c3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"60727d79247a1e8dc5da239cc2efb4965191b5c69c8c18d5a681af5f3d7e2d40\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-json": {
   "stars": 2,
   "createdAt": "2026-08-05",
-  "etag": "W/\"837e7ba5659b1c7cb24e744c3386e5791b4cbbe35639d5a6af3ea7c3be06b360\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a88d55379d173d76b4f1bfec1f21a1df292e32dbd56b37bda31b5e395b4e7c96\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-markdown": {
   "stars": 3,
   "createdAt": "2026-08-08",
-  "etag": "W/\"c2fe304ceb1f93cd47dc7e5f658f16f14b21240286452a21d021bb73cda294ef\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b8acfc19ba8f440804e459ba2816cdf8997d8f2dc65eb732ab251b9d269eeeaf\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-regex": {
   "stars": 2,
   "createdAt": "2026-08-07",
-  "etag": "W/\"d56995e80e500c5c3f61204d47c05c0b7a84d75a0a02ea4b5dc142b255ee1963\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"74dc3e471ee21148dd0a1fb5aab286524a3d51278bf6fd2376868f5cdf7ad65a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-schema": {
   "stars": 2,
   "createdAt": "2026-08-10",
-  "etag": "W/\"8846ae0b9a9a45f6bb7f093b3b580062b9eef8659d54d6da217b50b8e75edff1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b6b0d3b3e45dc485beb77c7e0f77c96e08e9ea02fcf688f5b48bae97fc2573f1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-stat": {
   "stars": 5,
   "createdAt": "2026-08-10",
-  "etag": "W/\"cf71913836923bfec8afdbbb899c7569147987006d6edb5ede15e0452e9df9ef\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8ff753665dd177e1885548efaaecfc2c1564c3d7aed2785bfdc770bf13bf5443\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-tool-time": {
   "stars": 3,
   "createdAt": "2026-08-06",
-  "etag": "W/\"30e64d6d76dfe4893ca2f813891e0497d87030c86b41a45b9ef3133b12a1c9e7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"255cf6526ffa7282aedc2d59064796aef48d4f216a5764e216ee6c669b8cdf0c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/dsh-toolkit": {
   "stars": 33,
   "createdAt": "2026-08-08",
-  "etag": "W/\"a16247cccfdce35ca43021aa6c0c23cb71aa6f35f6e8c8f9ab1cdafb4ea1e4ca\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"54a8c4d3f52a2794418544bd2d6aedaf468c333043fb60b433bb0a2107d21263\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/ex-setting": {
   "stars": 1,
   "createdAt": "2026-08-04",
-  "etag": "W/\"a972b16a75343505c214e7a6c513545611d7e52dc895dc8983b537b6bc9b7cf3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b3c77d5073b29f4641818dbac46ca85e4255d99eeee6c5140735c55b92418c8b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/fabric": {
   "stars": 18,
   "createdAt": "2026-08-06",
-  "etag": "W/\"15534109892dbe6e038c36beb2f67d467119f36367fbf16341df4bda7e2d8338\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ecade2b9b6c3cf745f758a0735d04e5b13c0fdccb64666ebb51d491c09dbd57a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/plugin-template": {
   "stars": 13,
   "createdAt": "2026-08-11",
-  "etag": "W/\"542a2a91dee43e7bc14e8168b2e7d49563c48d250e418157081c78aaf51625fb\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1a99510216667369602bf0559a6510baca186fe300f8dd58d0d77269a429cd15\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/Qwen-MM-Plugins": {
   "stars": 0,
   "createdAt": "2026-08-22",
-  "etag": "W/\"4777bbaaab32ec62137d6c9a862f30dfa50cd23249bf205da5b95540aa32a81e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"bc7e13e1b169db44073c1fb135dc3b0c0b9867bc99747331bd7b6ef312a6907c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/sandbox-micro": {
   "stars": 4,
   "createdAt": "2026-08-08",
-  "etag": "W/\"ca254c01e9a9bc079a862b57f8535cb4e3d3ab05196ad59ce2f1b6ec42e9e4ae\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"2e810a2838926f52afa672006d401865c25bd8948427575bf354e38c91d8540a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/sandbox-mxc": {
   "stars": 2,
   "createdAt": "2026-08-04",
-  "etag": "W/\"14604b5951246d8392f02641597175368015483ba07cd2190df1e29ced2cedf0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f2cea3f7745bf8276883a1a63eb5bc4145d39fc9057fb8d5decbb15b6372e16b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/sandbox-nono": {
   "stars": 2,
   "createdAt": "2026-08-10",
-  "etag": "W/\"6f954d42917e5e4ccf4689a8c53f8e6c05fca962699259ca2007f66e53f0ebf7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8ee096ded7a169191fe8128833e1ab310e1d786633fc13af45425d97e923c585\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/omdsh-dev/web-components": {
   "stars": 1,
   "createdAt": "2026-08-04",
-  "etag": "W/\"b64795d95190425f2f8db7d8cd13fd555b129367086648b102f98ad597ae6575\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"cfb8bf685859f586534d1d82aa7a0001215341709a08371ca2170085d55cfba8\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/openma-ai/deepseek-harness-acp": {
-  "stars": 80,
+  "stars": 81,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4fa6c48d99104abc9fea4040891ed73918108060d3fefde60754f95fbdecf023\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"910053c3ecaf677c3ff511767582c40100728b774f3ae140fdfa32cf2e89c7dd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/openma-ai/deepseek-harness-tui": {
-  "stars": 88,
+  "stars": 89,
   "createdAt": "2026-08-13",
-  "etag": "W/\"3e10e2e5b108fa13c1ddbc1d998e24f7d5408d4fe1be776e9c5c1da456e33776\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b47da6f2aaf5f97556e25f2767b97e2a42da73c676158206161bfeac86764fba\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/orziz/odai/tree/main/dsh/plugin": {
   "stars": null,
@@ -1762,10 +1762,10 @@
   "checkedAt": "2026-12-23"
  },
  "https://github.com/PerryLink/dsh-doublecheck": {
-  "stars": 63,
+  "stars": 64,
   "createdAt": "2026-08-14",
-  "etag": "W/\"1f02066b58eb4a1eeeb3c58d3453c983198cc3a9f49a05c171d10596d04b731f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"05b04e276ee3b3305d211e968dfdb47a33e0b4e33132492cd351742e5a18c556\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/PerryLink/dsh-draw": {
   "stars": 15,
@@ -1810,16 +1810,16 @@
   "checkedAt": "2026-12-23"
  },
  "https://github.com/PerryLink/dsh-mcp-panel": {
-  "stars": 100,
+  "stars": 103,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a367aa3b3b77089cfdf87ac12b69b195947469c03bca0f88a7749cffd5f21f22\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8a1253249bb1bf868ad715c10f39f31c51a5dfa340483a3e974bccfd9e74c980\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/PerryLink/dsh-memento": {
-  "stars": 147,
+  "stars": 149,
   "createdAt": "2026-08-13",
-  "etag": "W/\"1a3db559b9009496205c7a5e6b8d444594ca182481ccbf0e94ff1eeefd115235\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7a27b14b7816adadf444739964b54b8312fe2c8f512bf721a351b94400ae1a97\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/PerryLink/dsh-observe": {
   "stars": 21,
@@ -1894,28 +1894,28 @@
   "checkedAt": "2026-12-22"
  },
  "https://github.com/Phant0Meow/dsh-memory-meow": {
-  "stars": 430,
+  "stars": 436,
   "createdAt": "2026-08-14",
-  "etag": "W/\"20a70ebf1bc599cfa3648a2904c3a8bdace398d097981ab12126f62f00fd41e2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"19cb09ec2ed8283f8228c915cfbfc2f0dc015a55f7d360e0be9e15dc02dc8d57\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/phelpsyacht/dshmath-manim": {
   "stars": 6,
   "createdAt": "2026-08-14",
-  "etag": "W/\"f590c440bac858949eb28b8672056cf234caba1b8d5a68dc3221896a2729ed70\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ce2146dc12436deceb6593ddfc6ff3f33898bbf222aa7721fa818926886b4039\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/PicGo/dsh-plugin": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"c89f46997108ba2fa5f68037b7e7f91afda748eef5620786299dcd360f3422a9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"12cd9360a0323fb88b9ac51b32ae383679ef627bcc937ef5bb2b14250caddcb0\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/pk7j7sqryy-ops/dsh-token-pet": {
   "stars": 3,
   "createdAt": "2026-08-15",
-  "etag": "W/\"8c3ff70f6084076fd0dccb0f32651025bbad01347b459f0abe2a6805bed4b4e3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3bfc6776438f8e7757225bb06bfa8b4f35c220bf56d5d7c8a27826c67aad50aa\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/PolinniZhong/dsh-omi-voice": {
   "stars": 73,
@@ -1926,14 +1926,14 @@
  "https://github.com/qyw233/dsh-deeplink": {
   "stars": 4,
   "createdAt": "2026-08-13",
-  "etag": "W/\"706416b83fc7f00e61fe80c5e52e6769cadef1540149dbf0a7b1ad9a3622310a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c759e08ec0d7ea61afc10f04a3b4fb704af789662cd82fd4c7db36fac824eb5d\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/renat3u/dsh-web-archive": {
   "stars": 6,
   "createdAt": "2026-08-08",
-  "etag": "W/\"38e7f8a1a5e36aa3091946065c8096db0f729f1521ff939db2c01b1bc6580574\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"fbe1b3a9263a90f6c5d8e5e9c99c000551e49493dfd3797f344b4572541da34b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Renzic-Stone/DSH-EasyRewrite": {
   "stars": 144,
@@ -1956,14 +1956,14 @@
  "https://github.com/sakikoTGW/pack-agent": {
   "stars": 2,
   "createdAt": "2026-06-24",
-  "etag": "W/\"191b37a3cde4f693f9e4cd41d4e0f9a202983bbefb20e3ead9cef4dcdd984a0e\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7c1727c652f3faa4af086d32a9717e53ce61df36a2cb7f139b42095da3315fe2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/SamXiaBing/dsh-adb": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"36f4600668485c374e279d43dff58c30b4a856c9b717f7464839d2e0e97f0dd2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"21e43b2de80bc5d57ff4da1859ac39ceb6e54911baa0573b0ace91da71768f78\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/sandbaseai/dsh-plugin-store": {
   "stars": 3,
@@ -1980,38 +1980,38 @@
  "https://github.com/Sanqi-normal/dsh-webui-market-plugin": {
   "stars": 105,
   "createdAt": "2026-08-13",
-  "etag": "W/\"ff509772be8cfa9861a492f8d932ed56d25dbf9581039cbc36fedb4846c7b700\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"9a484eb40807889f96cb366efad4d03c5cee4aaac3a6e0fdba0532c51fc58aa9\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Sev7een/ds-api-usage": {
   "stars": 5,
   "createdAt": "2026-08-13",
-  "etag": "W/\"79b80cbe08e9cb8d429746fc17aeadde44d2dd85ce381849a5b35088e8c75b06\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"035ae91ad114e3222e7c72825254a2ee42ea9116dabdc82e194662ca62d2bd43\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Sev7een/dsh-plugin-automations": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"10ab74f89d50ba1b0f3cff1c45edc8a830200ad0d56cb97fa44ba8cb142f87e0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"85bf155fcf7b358263a8482228115d63ace45b08eca6b13b7cadfadaba403db4\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/SeverusZh/dsh-notify-windows": {
   "stars": 12,
   "createdAt": "2026-08-13",
-  "etag": "W/\"c9f4efbb8e526881aef85c8a232dab10a5811392bc393dc84b91b96ccb36b2c0\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"eb084344eaf6a837db7b028d2fa5c04bc220877d9a62cecbb9ff7b978150ed42\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Simon314620/dsh-turn-index": {
   "stars": 2,
   "createdAt": "2026-08-13",
-  "etag": "W/\"1a8a95e57e3ace1d8f370848ebea282dcd2c82a4d3b38a0ce2d1b2ed9f8ef9d1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d4f13bd54972697db370f62aab58d9439d6e30c48fbc1e352e3505e03599a0ee\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/siweina/dsh-novel-writer": {
-  "stars": 33,
+  "stars": 32,
   "createdAt": "2026-08-16",
-  "etag": "W/\"69262779bc5499ba802f93cae31f13e9a35006ed26bb377c19a301465f030318\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f31176ff5177383e8f0d7b7043e3d1a30fdcac6f861ccd7cbf3ab384cae04293\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/sjh9714/dsh-what-changed": {
   "stars": 2,
@@ -2020,46 +2020,46 @@
   "checkedAt": "2026-08-24"
  },
  "https://github.com/slywalker2006/dsh-passwords": {
-  "stars": 98,
+  "stars": 101,
   "createdAt": "2026-08-14",
-  "etag": "W/\"06e5af938faf8dbaa0712e38a1c3dc195a3074bfd03003eb550add7e948dfca7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c7361172e738e157bdc0fcfe984d9403fa1670a9c47973e658af32c1ab8fdf43\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Small-tailqwq/dsh-deep-whale": {
-  "stars": 3212,
+  "stars": 3227,
   "createdAt": "2026-08-13",
-  "etag": "W/\"c058c95dbc75c951aa0e6db5511a86dcc164b8de7322d0604d9a980169ca8074\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5927daf5c41cb8fda3e592291ed0b565305114380378cff48ae4aad699808841\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Small-tailqwq/dsh-tps": {
   "stars": 3,
   "createdAt": "2026-08-13",
-  "etag": "W/\"7279e9418aca5b15b24a9fb3ce6f97c7250b2e9b0fbd7688f471292169f521e6\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"8dbaa6e296f0d1f427cbbc8d615fff55aadb5b7b3879046bd74d36574e09bf50\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/SnowCrescenter-tech/dsh-milestone": {
   "stars": 25,
   "createdAt": "2026-08-13",
-  "etag": "W/\"6859d10515fcd16f7b0f45cf6e82178ead79afbdeeb35194a0c2eddc506de239\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"595fc7a74d940872c84b81ccae445a2b2219fbdf9864945de321104b8f765cc2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Starfie1d1272/dsh-builtin-toggles": {
   "stars": 7,
   "createdAt": "2026-08-13",
-  "etag": "W/\"112beed1a2d9b6afcc9c351d8d62cdb9b9f4b3a202eec7100dac2b4167b8b6df\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6df0b0ea7932f31877bfedeef7df630ba57d4880d4d3a8c18f7c7fd177a979fa\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/stopchewing/dsh-mcp-view": {
   "stars": 3,
   "createdAt": "2026-08-17",
-  "etag": "W/\"f0800c6cd592d27fcb96e779317dc79689b207151456e29c5ac25dfac6de88c9\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"0140ee7b6e3a87d94b6b4ffaf4fdb829d54f34dfed4f59a98fb340c7a22d24b2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Sttrevens/dsh-cost-meter": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"0bbae47e3a3297a215e76c05a0c785dc65199ce16526fb2758365768b3819078\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4a4bbba77174c4ccafa45569e3e372470d833887a50189acdacf563b32e5dc53\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/suimi8/dsh-test-runner": {
   "stars": 3,
@@ -2076,134 +2076,134 @@
  "https://github.com/sunshine-lang/dsh-pdf": {
   "stars": 7,
   "createdAt": "2026-08-14",
-  "etag": "W/\"cca0a9311730c1022cef4d5ad90a657b175a498382189c86e98aab9e77c244ac\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"2ffe4458e39490c3ee6d093378c49ba2e5632b9962f6214cdd1189ce9732cb9b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/sunshine-lang/dsh-weather": {
   "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"baff2fb06f0f0a032d6f150e0bb30d96953a2692b053067a1c8adeaac906551b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f9663d4ab96310fa4dfb0ee3b7003dd7ce244f527255d75ead8d0223432b5a23\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/suntianc/dsh-codex-auth": {
   "stars": 21,
   "createdAt": "2026-08-14",
-  "etag": "W/\"c59ee86643b0531aab64b3e07ba09c2528b210620b8e68b349b888bfb5d08896\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"baf5809a668eb95e50f9a261143223021a3eb55a04b5331ee6ef245e22b5b301\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/taxueseek/argo": {
-  "stars": 297,
+  "stars": 310,
   "createdAt": "2026-07-18",
-  "etag": "W/\"b26ec72a6d3e45c77f25b346309042c9e78ae445c46c253244df9dce45ea638f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6a23371ad8912ba0da33a5aa7d419cf12c4b3aab614e804b171bc7b6296af7eb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/THU-MAIC/dsh-openmaic": {
-  "stars": 166,
+  "stars": 178,
   "createdAt": "2026-08-13",
-  "etag": "W/\"23d6a48496dce8c6eb9b77e7885ac9501ac291ae972465e52854fdad329b6318\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3676c51c4b2273e29eacf02feae93b19783a9e280c99667d88d64d3a554cb4ff\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/tianxia--/dsh-llm-local-token": {
   "stars": 2,
   "createdAt": "2026-08-17",
-  "etag": "W/\"03ba38ab8582a22908a72464e4d80100a87d194dd9b675a94a3a7364500108e4\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"facd5cecd69ee4555ccc2d94d6840f8d46befa2704fcb6aeb9ec77fa23cdc5ff\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/timwhitez/dsh-self-evolving": {
   "stars": 9,
   "createdAt": "2026-08-15",
-  "etag": "W/\"16855ff2bd780615517d27f5270c3737552b248a6af9042d336337d93ec450b6\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f53472fbcd1e79c3ac818fb3f4a7b661bb2e0106d2fcdd7b844ddc4bc49ad4a6\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/titanwings/dsh-automation": {
-  "stars": 103,
+  "stars": 102,
   "createdAt": "2026-08-13",
-  "etag": "W/\"a167537a57d268d5c158e1cb6f015053c2a3f2d7ed85891a7053a2d53ea9fdc1\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f2982b45cc0c4ef7afbb282948ed4d89bb39e46f238fa72b4d56c8cb9088ec50\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/titanwings/dsh-plannotator": {
   "stars": 16,
   "createdAt": "2026-08-13",
-  "etag": "W/\"7321338b662858f28bac80a64a20bbc14927c5f41d0c7b781a2ccfc3966ced11\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"972564e2a1bba9b670884eca78c001da5cc54df07de120c1b500b2d951212097\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/TonyDua/dsh-web-search-exa": {
   "stars": 14,
   "createdAt": "2026-08-14",
-  "etag": "W/\"fccd5518a47f15b9cbbb25341ef590340e23bdcf88188c51117c3c66fcab9088\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"46d6bfb8e2363fe00c5667e64bf268b90394bd38c110c17dd17e68478edef807\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Tyan66666/billion-context-dsh": {
   "stars": 171,
   "createdAt": "2026-08-13",
-  "etag": "W/\"43dd37d83e4af8199f35247a30930675a2cbe4009254d86c21dbe69cc858cdc3\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"da01fc1a1c511adfcc0d47c4f153086d73d6ad7f5ee88583f22b480bcfb7dc5f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/v587d/dsh-opencode-go-usage": {
   "stars": 11,
   "createdAt": "2026-08-14",
-  "etag": "W/\"64927dba3c7c078c338eb9b3ffe26a0fa48d70d6f68f9eaaef923593deba37f4\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b6e51f1b37a1c7b432fa2404aa0062b702187eb0b8f4afed043ba70aafc8f1a2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vibeinging/dsh-agent-budget": {
   "stars": 1,
   "createdAt": "2026-08-09",
-  "etag": "W/\"bb9c99d37fc9687c3b08bede0e8d9c0fd3b3fb374f3a9f90d936108b56c25e89\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"939bc39709f5d3a9f84cef9b88110ce4e0433705f08cd1a34d769126402c85fb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vibeinging/dsh-tool-search": {
   "stars": 1,
   "createdAt": "2026-08-11",
-  "etag": "W/\"27e659f133f1e92c4c7d573c2c8f09ea17203e812489e78ad496ff12c2595222\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3ab7070044dfa0cbdf2ed9d04162c7d9dbd71fe1da8e60fe01e424df44b3fa09\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vibeinging/dsh-trace": {
   "stars": 1,
   "createdAt": "2026-08-11",
-  "etag": "W/\"05cde442bef7b9fda5b4778beaa5b45dd99e0b8f6480ef352275d6cc4056f19f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ccd680b1db4f258a02fc0a1a704b1225dd263ef7ef3d43eac296d41c86c533b1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vibeinging/dsh-turn-navigator": {
   "stars": 1,
   "createdAt": "2026-08-12",
-  "etag": "W/\"6596dab5788a9fd6bbba06f44b95207bf9d4978be156e5d17d149f0c676d16bf\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"aaa336e8c00ac80d05de058058bfc3c7d61a007e00e6fe98a5e8a59e1f045277\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vlln/dsh-loop": {
   "stars": 8,
   "createdAt": "2026-08-10",
-  "etag": "W/\"c183827bfd3f8fdcebc558b68ccbf8b92c93b011bc203ad83a1ee7b0a1677114\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"06c67897c2357c43d8fa81ad90932640db7957b38f8157ee6a0e1ea006fd9b26\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vlln/dsh-navbar": {
   "stars": 46,
   "createdAt": "2026-08-10",
-  "etag": "W/\"2a5fa06347e0935b140265a5bc5d5c2e2115973b999fadc2f060c6fe4bfff1c7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"cc16a9e626c6237a91ec539f1fa9ca79e91ad61cca91e637523eed02bf27a6af\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vlln/dsh-task-status": {
   "stars": 8,
   "createdAt": "2026-08-10",
-  "etag": "W/\"4e91676569b1e176afebd3406eba38cacbbf79d57c36a9c1732f3acf523a390f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"3166201b743a7e768fb332fcea49df36ed623e45b059c4401224b33d94aba87c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vlln/plugin-registry": {
   "stars": 60,
   "createdAt": "2026-08-04",
-  "etag": "W/\"b90b2fe2429a41855d69234451b05791a2701210197af6311aab06902a02a7d2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1dcd3e66096cbfc61ab96f9b4eed0401c94e0e406fab693a6a90c615341c446c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/vlln/whale-girl": {
-  "stars": 424,
+  "stars": 426,
   "createdAt": "2026-08-10",
-  "etag": "W/\"f6d30c0632d51bff714d3565084ec9f0805fde31cf0b827173d46fbcfc91b8a8\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"012c765e6a9f1683ed20129fba4ae2d99e4231a96cd67d3abc134b2e66898d8a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/WFMinerva/dsh-turn-cost": {
   "stars": 1,
   "createdAt": "2026-08-17",
-  "etag": "W/\"65cd6a867ea7bbe9d5c1aeed0770364db66720b43b2829aa26e91fb98d0d3e1f\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1d3a5ebb1ba5f57a301bdee06983dfc59d36abf235e03c0efdaa59f083daa676\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/whateverboy2333/dsh-flat-teams": {
   "stars": 1,
@@ -2214,20 +2214,20 @@
  "https://github.com/william-jin-cmu/dsh-evolve": {
   "stars": 13,
   "createdAt": "2026-08-06",
-  "etag": "W/\"df1a1ec9d43d7994f479123aa5cc9af7d733877d7a085249603126659c805ef6\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6b59f760306bd46f4186b2d8fbd0f5a57beaba75477722872f3a64418efea1cb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/william-jin-cmu/dsh-stickers": {
   "stars": 26,
   "createdAt": "2026-08-08",
-  "etag": "W/\"07f66a43a767bb719e1ebfb04c61f75117fcae2f6d3cca55a6fe7e0e06b73400\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"349d0496b8d77e7ce369cc64cee30d7f4bba1593b61aca34080230e63c9d1852\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Wine-Red/dsh-prompt-stash": {
   "stars": 2,
   "createdAt": "2026-08-13",
-  "etag": "W/\"b8479ec3de79d732935cc4e1f06287d2999d681785475c8d355c4b8702887381\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"5e9551002796f9a9d95d1b18f8668f426ed4c548fc7435812e3eda4ed7b1f68a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/wsxwj123/dsh-plugins/tree/main/packages/theme-gallery": {
   "stars": null,
@@ -2240,44 +2240,44 @@
  "https://github.com/wuxiangru915/dsh-review-loop": {
   "stars": 1,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e72741015fd78d3674cde62ac5c5f80bb3d2c0d2dda871815afeed46afa78600\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"041610ee93b07cce9300dc781b672ba40ce713b1e68d2f6db94bfac22b16d09f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xgone/dsh-remote": {
   "stars": 48,
   "createdAt": "2026-08-16",
-  "etag": "W/\"71e1d5e6381926fd308d5f4424b21c6177df737dbfa01d75bf87e45f2c851b1a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c42bf11ba1649652d1b082ea4d23bde49b34455f8f254e947498df2fc8744574\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xiaogu619520/dsh-plugin-task-panel": {
   "stars": 0,
   "createdAt": "2026-08-17",
-  "etag": "W/\"2d9fcf953f2c6514883a91b99bb5fdbc2d1900f3f1034e3feb20bafabc672817\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"925947d4a43cec5a9a0fd783c6546f4efa89ceb35ffa6aa9771c1c0512fde73f\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xiaoyanzi191/dsh-premium-themes": {
   "stars": 0,
   "createdAt": "2026-08-15",
-  "etag": "W/\"a0894f54dbff6407de3b15210b71dc81e854857429361f126dfffefe62079653\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"aba20386d0946012e8021a7a9b326a449b25ee80a76126e78de83c4c54df0031\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xiaoyuyu6420/dsh-backup": {
-  "stars": 56,
+  "stars": 58,
   "createdAt": "2026-08-14",
-  "etag": "W/\"35b412d189f162e166cc68e7776899081efbba5326f701778a76f4ea834bc150\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1e0d5a5c9d50b7c1cb795ff307ef2385bb4f78b28683af0c6b874424a2fceaee\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xiehuan123/coding-coach": {
   "stars": 6,
   "createdAt": "2026-08-14",
-  "etag": "W/\"14634e6f8cde086c4ffebd09a9f3ec6bf6e5ba14a7005a45797b530942919b9c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"23769ab57f7d55cf950b8b3db673ca0bd7c70fae1c5fe4d8dc9c31d209ef8a23\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xiehuan123/dsh-deepread": {
   "stars": 75,
   "createdAt": "2026-08-15",
-  "etag": "W/\"56f9c36b814e8c1456be88dbf20f0d9207ebeab865249e1522e4b734b704a639\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6c7dec5c77bfc77a43b40bdb8db7c47e80881e0f13a10c0c67ccd28108e275b2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xiejianjun000/eco-dsh-plugins": {
   "stars": 0,
@@ -2288,20 +2288,20 @@
  "https://github.com/xingyingyuzhui/dsh-updater-ui": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"5e201ea14a9d4c438c7216c4e927997d4060baf3d546398604a0873bfa3bfbf7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"974d446f1bff2aa8aad232bf2c173a612ab56c901aaa1c77eee6583118b6e97b\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/xmutfyh/dsh-plugin-writing-guard": {
   "stars": 51,
   "createdAt": "2026-08-15",
-  "etag": "W/\"03f71363bcbc319b65fae2270ad9c204e84d181af224646d1859b3a381f6f1ec\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ef22c1e795dfe53624ebcc1fd63a8798d7b9d5164c2a3d6a4319d428a5579c73\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Xplore-LAB/dsh-plugin-asmemory": {
   "stars": 0,
   "createdAt": "2026-08-13",
-  "etag": "W/\"615872330e2f421d8e39e2239e3940c5bff392ae6c1265d4347d52061273dc13\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"cb6da3a4165b147d1615d55463f38b95a8af4e1bf5be00438a93780074c24fdb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/yanglaofish/dsh-skill-manager": {
   "stars": 6,
@@ -2312,134 +2312,134 @@
  "https://github.com/yangyunsong023/dsh-sxs-anti-bot-http": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"8ab294123009f036240c92bdf5760cb176b597d55fc9bcde2d6dc8e10583571c\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"cfd2b6782445ec20ffd31a1bc7c77d9eec5ae6a1bcedca2745926d15f1136cd5\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/yangyunsong023/dsh-sxs-news-collector": {
   "stars": 2,
   "createdAt": "2026-08-16",
-  "etag": "W/\"64a83e579e44c07f32a54041584c1c2b3a45e98ae3f30b4f0d71e10be9ddba4d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"e4449b72f291c197aca4c19724bf17622851a35fb5b50885e8b955bea591da85\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/yflmq001/dsh-cost-tracker": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"d7e5e0482e9f544d067440f4dec847656fbf966aed83bcb865b6ab6fdc542304\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"49dd2d9ef84ee06091d00a46f3328577ee7992321eff77446aeccca85eb4e0f8\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ylwl1997/noatmark-dsh-plugin": {
   "stars": 1,
   "createdAt": "2026-08-14",
-  "etag": "W/\"f7bf76f6edf4cb5e5b1411faac2397004a913ab28c4feb29664f58c2a8eea45a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f248756d65a67750deb3f95e63812368f32a75ad68d3065adadb93bcbdaa3bdd\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/yoli-mi/dsh-client-ui-custom": {
   "stars": 41,
   "createdAt": "2026-08-15",
-  "etag": "W/\"1a5981c9eed3413223515b795a8259df33639186dd64cd6214f44eb06ff6102d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7a70294abe9833e0d5de2d31946f2ef6f3bc0d642f530df748792206ffcd43a1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ysr666/dsh-vision-router": {
-  "stars": 1332,
+  "stars": 1339,
   "createdAt": "2026-08-13",
-  "etag": "W/\"5d183d70f172f98efdad09f34c34656af5164d7110f963371ae79a795d2fc5e2\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"4c93e37ff7bed0c14b9f4ecbe52b967c098c0172e42d4f316ac8806c589582f8\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/yuezengwu/dsh-explain": {
   "stars": 15,
   "createdAt": "2026-08-12",
-  "etag": "W/\"4cf5101056cc57587bc3758e75f6fba45ba744bdab08eea7f7f61057810a9fbc\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"f689958b6e573b91fe5ffafc2d7501b5e053fcce54ee7e6ceb67804db9cac488\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Yuuz12/dsh-webui-auth": {
   "stars": 16,
   "createdAt": "2026-08-14",
-  "etag": "W/\"dbd19f951451cc2c4b51d195ce619d74f0b5cead6fe221f98380d7abb3186971\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c81e559a86433c5a155af4dedf706baa5f06cf631588608b85288d0b0ef02dbe\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/yyyyukari/dsh-plugin-workshop": {
-  "stars": 25,
+  "stars": 24,
   "createdAt": "2026-08-14",
-  "etag": "W/\"0046955d8f4b2bb07c9dbaf75c3f0cccd2b83e001ab6b7cff88931a8ca429a9a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"da353ba71cddf747c667c8c73f3bc03e18715e683b9149145467edd6cf3cdef3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zealot00/dsh-pet": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"dfd4264ada04512d737ae1ce057d54f4533686fc835bb1599147250372504c44\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6e6c6910a5d2582de7f876ed57e396458b89e33f9ae3dda250c544de675ed753\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zh667/TokenLedger": {
   "stars": 205,
   "createdAt": "2026-08-14",
-  "etag": "W/\"adce0a8c0b62f3d3fff1e3ba28fba6c0684b5582381a32c5469342f38b5d3078\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"d36a776519c7d94eb35993388300572df56f233aad27a6c5ca56bf3c4f9f7cfa\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Zhangbo-cn/dsh-voice-input-plugin": {
   "stars": 7,
   "createdAt": "2026-08-15",
-  "etag": "W/\"6e3f72de5f86fa5d57b80745dd26eec87666d5a44a85976f761798af34030c13\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"b2db4d11afc933a5ec944a2fccae9b7403f9d71b996db8845143026b69fa12d2\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zhaoolee/notes": {
-  "stars": 361,
+  "stars": 364,
   "createdAt": "2026-03-15",
-  "etag": "W/\"f81d20628f5077ee66d7cc7c5e4086ff61753463f9acb5e6f8241526ee82bc08\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c6b589cd36acda163f0a99b91b27e23bae9b2911e221222569441c9ce7abc97c\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/Zhenyu98/dsh-context-doctor": {
-  "stars": 81,
+  "stars": 82,
   "createdAt": "2026-08-12",
-  "etag": "W/\"4499bc4d71eec156597888f66b3f93be81c48e5461ae33027675c3132e601ba7\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1c1ccffc05bef5a82d833bbe32c93950fa50ae2eb8942052e1f6ebf136000b5a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zhtx2024/dsh-skin-switcher": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"6004b4da1f287b7d641a705ca63c081090ea4a9dfe809e907d846431f0b7df17\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"1af794467e508cab35afe32f99d427f7c59f9b728fdb977cfa5f842b40edaceb\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zhu1090093659/dsh-web-ui": {
-  "stars": 10865,
+  "stars": 10914,
   "createdAt": "2026-08-12",
-  "etag": "W/\"c00ecd694cf1bf18631814ee99861932b1d2970af01d4c523f60cb571859bd1d\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"efc8fc5fa07c3fca6f3405922713e248eb5d7bce9e2a592b162b725c8c366e26\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zimai233/dsh-adhd-copilot": {
-  "stars": 7,
+  "stars": 8,
   "createdAt": "2026-08-14",
-  "etag": "W/\"2693e3e69c5b6e70a0ab2f198bc2b04527ae31f767616598714d1192519949ef\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"7c104960c316611dfa5c32f521f06ba15f8acfd2b5eb27bbc211e460f07c7b02\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zimai233/dsh-exam-countdown": {
   "stars": 3,
   "createdAt": "2026-08-14",
-  "etag": "W/\"479297c1aeaa97a8d9aa934e27a6c3b3f4eaaf478a1c267f5240289cc99abefb\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"ebeada0857789af6456ceb39be2cbb5c021f85f8e63e913f06ea83bc5660a3f1\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zimai233/dsh-figma-to-lottie": {
   "stars": 4,
   "createdAt": "2026-08-14",
-  "etag": "W/\"617599c7f62e9bd64e09037aebca3dc44efaf0d64bd0565b6dd679cdaeb29993\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"a83cb671f24da2768e7eaebd86b07c96a2136aea75b40efc8427f39214e0fd4a\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zimai233/dsh-image-search": {
   "stars": 2,
   "createdAt": "2026-08-14",
-  "etag": "W/\"a69765aa342b0c3c41012c54f7fd1f7baf748859e682183c325f64b683595e88\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"6c49d8b08f66af99b5aa1fcd2ef12c0869607809d7c368d2023298f9ca2efbd3\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zimai233/dsh-video-downloader": {
   "stars": 5,
   "createdAt": "2026-08-14",
-  "etag": "W/\"8f1b2ec9ba58cd1f75f50195e363db4e006398b7ae6a64d80324284ea3a248a6\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"20d125316aa6b44c0e9a49ca5b9dcdd4a37f39679e14528811ff740d10ed4d58\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/zimai233/dsh-wash-calendar": {
   "stars": 0,
   "createdAt": "2026-08-14",
-  "etag": "W/\"9c249ad1478ee5751444c555512200690c56118ac1412230d27565814dc8678b\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"44c45e4dd2064cb237fed321541f890d5e6395887f8f9737a13b36ed4f44ff41\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ZK-Andy/dsh-continual-evolve": {
   "stars": 23,
@@ -2450,13 +2450,13 @@
  "https://github.com/zp-home/dsh-recommend": {
   "stars": 27,
   "createdAt": "2026-08-13",
-  "etag": "W/\"436e6d8a962180295dd4226b4c5845181920c0773f955953bab4c2fbd3473a3a\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"c9afaa35bbff8531dc7ed8e78c39ac2ed9909e5704e1a7cf6546acd21eca2956\"",
+  "checkedAt": "2026-12-28"
  },
  "https://github.com/ZSeven-W/dsh-openpencil": {
-  "stars": 273,
+  "stars": 276,
   "createdAt": "2026-08-12",
-  "etag": "W/\"869b2ae7751dae1b829e43a4005bab382a549e3ea7a305e0dff928f9598baabf\"",
-  "checkedAt": "2026-12-21"
+  "etag": "W/\"09534d553bf41d2d25498a4b1a164d404fe4d8ba3918133f17930de2ee0863c9\"",
+  "checkedAt": "2026-12-28"
  }
 }
