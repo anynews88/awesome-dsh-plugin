@@ -4051,7 +4051,7 @@
     "en": "Skill lifecycle manager for DSH: list / edit / import / enable / disable skills under a global-workspace-session three-layer model, with unified settings & conversation UI, cross-layer search and pagination."
    },
    "npm": "@yanglaofish/dsh-skill-manager",
-   "stars": 6,
+   "stars": 7,
    "createdAt": "2026-08-18",
    "install": "dsh plugin --profile web add @yanglaofish/dsh-skill-manager",
    "added": "2026-08-18"
